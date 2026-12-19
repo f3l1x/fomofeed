@@ -1,10 +1,28 @@
 import RSS from "rss";
 import type { FeedItem, FeedSource } from "./types.ts";
-import { writeFile, mkdir } from "node:fs/promises";
+import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { join } from "node:path";
 import { FEEDS_DIR } from "./constants.ts";
 import { baseUrl } from "./config.ts";
 import { stripHtml } from "./parser.ts";
+
+// Volatile fields that change on every run without any real content change.
+function normalizeVolatile(content: string): string {
+  return content
+    .replace(/<lastBuildDate>[^<]*<\/lastBuildDate>/, "")
+    .replace(/^\{"generated":"[^"]*"/, "{");
+}
+
+// Skip the write when only volatile timestamps differ, so git sees no change.
+async function writeIfChanged(filePath: string, content: string): Promise<void> {
+  try {
+    const existing = await readFile(filePath, "utf-8");
+    if (normalizeVolatile(existing) === normalizeVolatile(content)) return;
+  } catch {
+    // File doesn't exist yet — write it.
+  }
+  await writeFile(filePath, content, "utf-8");
+}
 
 function cleanDescription(s: string | undefined): string | null {
   const clean = stripHtml(s);
@@ -67,7 +85,7 @@ export async function writeFeed(source: FeedSource, items: FeedItem[]): Promise<
   const categoryDir = join(FEEDS_DIR, source.category);
   await mkdir(categoryDir, { recursive: true });
   const filePath = join(categoryDir, `${source.id}.xml`);
-  await writeFile(filePath, xml, "utf-8");
+  await writeIfChanged(filePath, xml);
   return filePath;
 }
 
@@ -114,7 +132,7 @@ export async function writeAggregatedFeed(
 
   await mkdir(FEEDS_DIR, { recursive: true });
   const filePath = join(FEEDS_DIR, `${category}.xml`);
-  await writeFile(filePath, feed.xml({ indent: true }), "utf-8");
+  await writeIfChanged(filePath, feed.xml({ indent: true }));
   return filePath;
 }
 
@@ -142,7 +160,7 @@ export async function writeJsonIndex(
   const data = { generated: new Date().toISOString(), feeds };
   await mkdir(FEEDS_DIR, { recursive: true });
   const filePath = join(FEEDS_DIR, "data.json");
-  await writeFile(filePath, JSON.stringify(data), "utf-8");
+  await writeIfChanged(filePath, JSON.stringify(data));
   return filePath;
 }
 
@@ -189,6 +207,6 @@ export async function writeCompanyFeed(
   const companyDir = join(FEEDS_DIR, "company");
   await mkdir(companyDir, { recursive: true });
   const filePath = join(companyDir, `${company}.xml`);
-  await writeFile(filePath, feed.xml({ indent: true }), "utf-8");
+  await writeIfChanged(filePath, feed.xml({ indent: true }));
   return filePath;
 }
