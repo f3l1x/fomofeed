@@ -4,14 +4,70 @@
         <description><![CDATA[RSS feed for Surge AI Blog]]></description>
         <link>https://www.surgehq.ai/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:43:13 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:02:27 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/surge-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Wed, 30 Dec 2020 22:46:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[The Smallest Claude Is a Better Software Engineer Than the Biggest GPT]]></title>
-            <description><![CDATA[We benchmarked five frontier coding agents on 60 real software engineering tasks. Every Claude beat every GPT. The biggest difference? Staff-level engineering judgment.]]></description>
+            <title><![CDATA[Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price]]></title>
+            <description><![CDATA[Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.]]></description>
+            <link>https://www.surgehq.ai/blog/gemini-helium</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
+            <pubDate>Thu, 19 Nov 2020 18:33:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reward Hacking Starts in the Environment]]></title>
+            <description><![CDATA[We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.]]></description>
+            <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
+            <pubDate>Thu, 23 Apr 2020 14:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Passing the Tests Isn't the Job: Training GLM 5.3 for Engineering Judgment]]></title>
+            <description><![CDATA[RL on 2,209 Surge engineering tasks more than doubled GLM 5.3’s sudo L7 score and added 24.3pp on Terminal-Bench 4 by teaching judgment, not just code.]]></description>
+            <link>https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</guid>
+            <pubDate>Sun, 26 Jan 2020 05:32:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[DAYJOB: Accounting — Can AI Agents Be Trusted With the Books?]]></title>
+            <description><![CDATA[DAYJOB: Accounting tests whether they can do the work of professional accountants: investigating messy evidence, catching issues nobody explicitly flagged, and knowing when not to make a change.]]></description>
+            <link>https://www.surgehq.ai/blog/dayjob-accounting</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-accounting</guid>
+            <pubDate>Fri, 09 Oct 2020 02:06:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Newtonometry: Could AI Have Discovered Gravity Too?]]></title>
+            <description><![CDATA[Newtonometry, Surge AI's new applied science benchmark testing whether AI agents can do the work of real scientists.]]></description>
+            <link>https://www.surgehq.ai/blog/newtonometry</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/newtonometry</guid>
+            <pubDate>Sat, 21 Nov 2020 23:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Glimmers of RSI: Coding Agents Are on an Exponential Curve]]></title>
+            <description><![CDATA[Coding agents aren't just improving. They're improving faster and developing the engineering judgment to debug complex systems, verify their own work, and challenge flawed assumptions. Surge AI's latest research explores how these advances in coding signal the beginnings of recursive self-improvement.]]></description>
+            <link>https://www.surgehq.ai/blog/glimmers-of-rsi</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/glimmers-of-rsi</guid>
+            <pubDate>Fri, 22 May 2020 09:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gemini 4 Neon Scores #1 on the Tuesday@Work Index, Overtaking Claude]]></title>
+            <description><![CDATA[Gemini 4 Neon tops our Tuesday@Work Index at 71.6, leading Finance, GDP.xlsx, and Riemann-bench while excelling across professional work.]]></description>
+            <link>https://www.surgehq.ai/blog/gemini-4-neon</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-4-neon</guid>
+            <pubDate>Wed, 16 Dec 2020 19:48:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[DAYJOB: Law — Can AI Agents Think Like Lawyers?]]></title>
+            <description><![CDATA[DAYJOB: Law challenges AI agents to investigate independently, reason through complex legal problems, and exercise professional judgment when evidence is incomplete or contradictory.]]></description>
+            <link>https://www.surgehq.ai/blog/dayjob-law</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-law</guid>
+            <pubDate>Thu, 23 Jul 2020 03:37:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Smallest Claude is a Better Software Engineer Than the Biggest GPT]]></title>
+            <description><![CDATA[We benchmarked the top Claude and GPT models on sudo L7. Every Claude beat every GPT.]]></description>
             <link>https://www.surgehq.ai/blog/claude-vs-gpt-software-engineering</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/claude-vs-gpt-software-engineering</guid>
             <pubDate>Sun, 24 May 2020 23:09:00 GMT</pubDate>
@@ -45,7 +101,7 @@
             <pubDate>Tue, 28 Jul 2020 11:46:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[sudo L7: Can Coding Agents Act Like Staff Engineers?]]></title>
+            <title><![CDATA[sudo L7: Do Coding Agents Have the Taste and Judgment of Staff Engineers?]]></title>
             <description><![CDATA[Introducing sudo L7, a coding benchmark testing whether AI agents can go beyond correct code and exercise staff-level engineering judgment.]]></description>
             <link>https://www.surgehq.ai/blog/sudo-l7</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/sudo-l7</guid>
@@ -435,6 +491,20 @@
             <link>https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</guid>
             <pubDate>Tue, 30 Jun 2020 16:28:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Better Judgment, Not Just Better Tool Use: What Nemotron Learned From RL]]></title>
+            <description><![CDATA[Reinforcement learning on Surge data nearly doubled Nemotron’s workflow completion on AutomationBench, improving performance on unseen apps, information gathering, problem-solving, and policy compliance.]]></description>
+            <link>https://www.surgehq.ai/blog/nemotron-automationbench-training</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/nemotron-automationbench-training</guid>
+            <pubDate>Wed, 03 Jun 2020 07:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Coding Agent Harnesses Don’t Replace Good Judgment]]></title>
+            <description><![CDATA[Coding agent harnesses and skill packs mostly fail to teach the model new skills. The gains mostly come from getting the agent to think longer – and those gains are less efficient than setting a higher reasoning effort natively.]]></description>
+            <link>https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</guid>
+            <pubDate>Mon, 18 May 2020 05:03:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

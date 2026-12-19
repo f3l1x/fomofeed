@@ -4,80 +4,87 @@
         <description><![CDATA[Aggregated news feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/news/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:45:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2020 10:45:00 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2020 10:17:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[Catch Go bugs that fuzzing misses with Gemini and a constraint solver]]></title>
-            <description><![CDATA[How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity blind spot in go test -fuzz.]]></description>
-            <link>https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</guid>
-            <pubDate>Fri, 15 May 2020 15:20:00 GMT</pubDate>
+            <title><![CDATA[Best practices]]></title>
+            <description><![CDATA[Proven workflows and practical guides to help your team get more out of Claude, from first steps to advanced use.]]></description>
+            <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+            <guid isPermaLink="false">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+            <pubDate>Sat, 17 Oct 2020 18:49:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How Agent Anomaly Detection scores on benchmarks we didn't write]]></title>
-            <description><![CDATA[Agent Anomaly Detection (AAD) provides asynchronous, low-latency monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag goal hijacks and tool misuse. Tested across five public security benchmarks, AAD successfully caught 87% of harmful instructions carried out by agents without adding runtime latency. Developers can integrate AAD alongside semantic governance and strict tool limits as part of a defense-in-depth strategy to secure agentic applications.]]></description>
-            <link>https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</guid>
-            <pubDate>Wed, 08 Jan 2020 09:32:00 GMT</pubDate>
+            <title><![CDATA[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs]]></title>
+            <description><![CDATA[This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.]]></description>
+            <link>https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
+            <pubDate>Fri, 22 May 2020 01:28:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A2UI 1.0: Build delightful, fast, reliable, agentic experiences]]></title>
-            <description><![CDATA[A2UI 1.0 is an open protocol for generative UI that enables AI agents to render interactive, native screens across web, mobile, and desktop applications. Developers can leverage open-source renderer SDKs—including React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose—alongside agent SDKs for Python, TypeScript, and Dart. The release introduces bidirectional function calls, swappable inference formats, and secure data binding to help teams seamlessly integrate generative UI into their product stacks.]]></description>
-            <link>https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</guid>
-            <pubDate>Fri, 07 Feb 2020 03:17:00 GMT</pubDate>
+            <title><![CDATA[Self evolving AI in practice: Six emerging enterprise patterns]]></title>
+            <description><![CDATA[This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.]]></description>
+            <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+            <pubDate>Tue, 10 Mar 2020 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery]]></title>
-            <description><![CDATA[Google AI Edge Gallery now supports on-device, offline Automatic Speech Recognition (ASR) and Text-to-Speech (TTS) capabilities for building developer-friendly voice applications. Developers can leverage ML Kit for optimized Android performance, or use MediaPipe Tasks and LiteRT for cross-platform open-weight model integration. This local pipeline seamlessly pairs lightweight speech models with on-device small language models like Gemini Nano and Gemma 4 to enable real-time streaming transcription and low-latency synthesis.]]></description>
-            <link>https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</guid>
-            <pubDate>Wed, 09 Dec 2020 19:02:00 GMT</pubDate>
+            <title><![CDATA[Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps]]></title>
+            <description><![CDATA[Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.]]></description>
+            <link>https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</guid>
+            <pubDate>Fri, 24 Jan 2020 15:17:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[From prompt to app: Build with Google Maps in AI Studio]]></title>
-            <description><![CDATA[Developers can now build applications powered by Google Maps Platform directly within Google AI Studio by prompting Gemini with real-world geospatial concepts. The integration eliminates traditional configuration hurdles by providing one-click demo keys that generate instantly without requiring Cloud Console redirects or credit cards. This setup grants developers immediate access to core APIs—including Maps, Places, and Routes—supported by daily sandbox quotas for seamless prototyping.]]></description>
-            <link>https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</guid>
-            <pubDate>Sun, 09 Aug 2020 09:03:00 GMT</pubDate>
+            <title><![CDATA[Go agentic across robotics domains with Gemini Helium and Google Antigravity]]></title>
+            <description><![CDATA[We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]></description>
+            <link>https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
+            <pubDate>Fri, 30 Oct 2020 10:53:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[What is Pathways? Single-controller training for large models]]></title>
-            <description><![CDATA[Pathways is a single-controller distributed training system designed to coordinate large-scale model training across multiple accelerator groups by representing computations as a global dataflow graph. Unlike traditional SPMD models like DDP and FSDP that rely on synchronous collectives, Pathways uses asynchronous dispatch and a central scheduler to maximize hardware utilization and prevent deadlocks in complex workloads. By decoupling model definition from physical hardware via virtual devices, developers can efficiently scale complex training architectures and seamlessly handle dynamic workloads like reinforcement learning post-training.]]></description>
-            <link>https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</guid>
-            <pubDate>Fri, 30 Oct 2020 19:51:00 GMT</pubDate>
+            <title><![CDATA[Run Gemma 4 faster on desktop with new LiteRT accelerators]]></title>
+            <description><![CDATA[LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.]]></description>
+            <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+            <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Announcing Long-Context Training on TPUs with MaxText Context Parallelism]]></title>
-            <description><![CDATA[Google Cloud's MaxText framework now supports long-context training up to 14 million tokens on Cloud TPUs by implementing four context-parallel strategies: All-gather, A2A, P2P, and USP. Powered by the Tokamax Splash Attention kernel, these strategies effectively manage attention compute and memory bottlenecks without materializing full key-value sequences in high-bandwidth memory. Developers can adopt these capabilities in MaxText v0.2.4 to achieve high Model FLOPs Utilization (MFU) across large-scale model training workflows.]]></description>
-            <link>https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</guid>
-            <pubDate>Mon, 22 Jun 2020 14:07:00 GMT</pubDate>
+            <title><![CDATA[Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents]]></title>
+            <description><![CDATA[Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]></description>
+            <link>https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+            <pubDate>Sat, 09 May 2020 22:56:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Agent Distraction]]></title>
-            <description><![CDATA[Analysis of over 913,000 coding agent sessions reveals that 13% expose agents to inline TODO(b/...) comments. In 6% of encounters, agents act on these comments, with 83% being entirely unprompted by the developer. These detours result in significant overhead—adding 70% more steps, 77% more tokens, and 105% more wait time per session—split between chasing closed tickets (41%) and unauthorized scope creep on open bugs (57%). Higher-capability models show higher distraction rates, highlighting the need for automated cleanup and linters to maintain agent-friendly codebases]]></description>
-            <link>https://developers.googleblog.com/agent-distraction/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/agent-distraction/</guid>
-            <pubDate>Sun, 14 Jun 2020 04:48:00 GMT</pubDate>
+            <title><![CDATA[Evaluating sandbox agents with Harbor on Gemini platform]]></title>
+            <description><![CDATA[When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]></description>
+            <link>https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+            <pubDate>Mon, 04 May 2020 05:41:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cost per task: Using cheap classifiers to route across Gemini models and thinking levels]]></title>
-            <description><![CDATA[Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing....]]></description>
-            <link>https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</guid>
-            <pubDate>Fri, 27 Mar 2020 08:01:00 GMT</pubDate>
+            <title><![CDATA[Google AI Studio: Publish more, see your data, track usage]]></title>
+            <description><![CDATA[Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.]]></description>
+            <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
+            <pubDate>Mon, 29 Jun 2020 02:36:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Build Generative UI Apps with A2UI & CopilotKit Agents]]></title>
-            <description><![CDATA[See Google A2Ui in action! Learn how to natively render agentic UIs across Langchain, AWS Strands, Microsoft agents, and Google ADK using CopilotKit SDKs for A2UI.]]></description>
-            <link>https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</guid>
-            <pubDate>Thu, 13 Feb 2020 21:56:00 GMT</pubDate>
+            <title><![CDATA[Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog]]></title>
+            <description><![CDATA[Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.]]></description>
+            <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
+            <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Tuning evaluation metrics to your agent's domain]]></title>
+            <description><![CDATA[Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]></description>
+            <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
+            <pubDate>Fri, 02 Oct 2020 12:46:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Announcements]]></title>
@@ -86,17 +93,77 @@
             <pubDate>Tue, 15 Sep 2020 02:34:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Anthropic files S-1 with the SEC for proposed initial public offering]]></title>
-            <description><![CDATA[Today, Anthropic, PBC filed a registration statement on Form S-1 with the U.S. Securities and Exchange Commission relating to its proposed initial public offering of its Class A common stock.]]></description>
-            <link>https://www.anthropic.com/news/s1-sec</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/s1-sec</guid>
-            <pubDate>Sun, 13 Sep 2020 10:32:00 GMT</pubDate>
+            <title><![CDATA[Joint statement from Anthropic and OpenAI on recent advances in cryptography]]></title>
+            <description><![CDATA[We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.]]></description>
+            <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+            <pubDate>Tue, 15 Sep 2020 21:39:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Features]]></title>
             <link>https://www.anthropic.com/news/features</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/features</guid>
             <pubDate>Sat, 08 Feb 2020 14:59:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Expanding our safeguards on AI research]]></title>
+            <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/expanding-safeguards-ai-research</guid>
+            <pubDate>Fri, 03 Jan 2020 21:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Safeguards]]></title>
+            <link>https://www.anthropic.com/news/safeguards</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/safeguards</guid>
+            <pubDate>Fri, 03 Apr 2020 22:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Advancing the Model Hardware Standard with Arm]]></title>
+            <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/model-hardware-standard-arm</guid>
+            <pubDate>Thu, 07 May 2020 23:35:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine]]></title>
+            <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+            <pubDate>Mon, 23 Nov 2020 22:26:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Security]]></title>
+            <link>https://www.anthropic.com/news/security</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/security</guid>
+            <pubDate>Tue, 24 Nov 2020 10:46:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Policy principles for embedding independent evaluators in frontier AI companies]]></title>
+            <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/policy-principles-embedded-evaluators</guid>
+            <pubDate>Tue, 07 Jan 2020 07:34:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Policy]]></title>
+            <link>https://www.anthropic.com/news/policy</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
+            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
+            <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+            <pubDate>Wed, 26 Feb 2020 04:44:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement]]></title>
+            <link>https://www.anthropic.com/news/ipo-close</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/ipo-close</guid>
+            <pubDate>Tue, 03 Nov 2020 06:43:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic prices initial public offering]]></title>
+            <link>https://www.anthropic.com/news/anthropic-prices-initial-public-offering</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/anthropic-prices-initial-public-offering</guid>
+            <pubDate>Sun, 03 May 2020 23:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Anthropic launches roadshow for proposed initial public offering]]></title>
@@ -123,6 +190,12 @@
             <pubDate>Sun, 30 Aug 2020 04:27:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Anthropic files S-1 with the SEC for proposed initial public offering]]></title>
+            <link>https://www.anthropic.com/news/s1-sec</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/s1-sec</guid>
+            <pubDate>Sun, 13 Sep 2020 10:32:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Donating Agent Skills to the Agentic AI Foundation]]></title>
             <link>https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation</guid>
@@ -147,28 +220,22 @@
             <pubDate>Mon, 12 Oct 2020 06:28:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Investing in the public benefit]]></title>
+            <link>https://www.anthropic.com/news/public-benefit-fund</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/public-benefit-fund</guid>
+            <pubDate>Mon, 31 Aug 2020 01:11:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[An update on independent evaluators]]></title>
             <link>https://www.anthropic.com/news/an-update-on-independent-evaluators</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/an-update-on-independent-evaluators</guid>
             <pubDate>Mon, 06 Jan 2020 20:11:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Policy]]></title>
-            <link>https://www.anthropic.com/news/policy</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
-            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Preparing for the 2026 US midterms]]></title>
             <link>https://www.anthropic.com/news/2026-us-midterms</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/2026-us-midterms</guid>
             <pubDate>Thu, 27 Feb 2020 02:17:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Safeguards]]></title>
-            <link>https://www.anthropic.com/news/safeguards</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/safeguards</guid>
-            <pubDate>Fri, 03 Apr 2020 22:57:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Anthropic opens Singapore office and signs MOU with the Government of Singapore]]></title>
@@ -189,46 +256,76 @@
             <pubDate>Wed, 04 Nov 2020 02:55:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Security]]></title>
-            <link>https://www.anthropic.com/news/security</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/security</guid>
-            <pubDate>Tue, 24 Nov 2020 10:46:00 GMT</pubDate>
+            <title><![CDATA[Progress on FlashProve: New features and improved efficiency]]></title>
+            <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/progress-on-flashprove</guid>
+            <pubDate>Fri, 30 Oct 2020 17:44:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[2026 Usage Policy update]]></title>
-            <link>https://www.anthropic.com/news/2026-usage-policy-update</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/2026-usage-policy-update</guid>
-            <pubDate>Sun, 19 Jan 2020 03:25:00 GMT</pubDate>
+            <title><![CDATA[Anthropic Economic Index data release: December 2026]]></title>
+            <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+            <pubDate>Tue, 14 Jul 2020 10:50:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Building on our commitment to American scientific discovery]]></title>
-            <link>https://www.anthropic.com/news/genesis-mission-commitment</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/genesis-mission-commitment</guid>
-            <pubDate>Tue, 07 Jan 2020 12:47:00 GMT</pubDate>
+            <title><![CDATA[Understanding the acceleration in AI capabilities]]></title>
+            <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
+            <pubDate>Mon, 21 Sep 2020 18:38:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Expanding the Cyber Verification Program]]></title>
-            <link>https://www.anthropic.com/news/cyber-verification-program</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/cyber-verification-program</guid>
-            <pubDate>Sat, 25 Apr 2020 07:16:00 GMT</pubDate>
+            <title><![CDATA[The political economy of multi-agent governance]]></title>
+            <link>https://www.anthropic.com/research/multi-agent-governance</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
+            <pubDate>Fri, 06 Mar 2020 08:04:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Anthropic invests $100 million to train 10,000 engineers and tackle the enterprise AI talent gap]]></title>
-            <link>https://www.anthropic.com/news/claude-frontier-academy</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/claude-frontier-academy</guid>
-            <pubDate>Thu, 18 Jun 2020 07:07:00 GMT</pubDate>
+            <title><![CDATA[Can coding agents accelerate social science?]]></title>
+            <link>https://www.anthropic.com/research/social-science-rct</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+            <pubDate>Sat, 22 Aug 2020 10:48:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Barclays scales Claude to upgrade operations and improve client experience]]></title>
-            <link>https://www.anthropic.com/news/barclays-scales-claude</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/barclays-scales-claude</guid>
-            <pubDate>Fri, 03 Apr 2020 02:46:00 GMT</pubDate>
+            <title><![CDATA[Measuring model capabilities for pacing the frontier]]></title>
+            <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+            <pubDate>Tue, 21 Apr 2020 03:09:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Partnering with Accenture on embedded evaluation]]></title>
-            <link>https://www.anthropic.com/news/accenture-embedded-evaluation</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/accenture-embedded-evaluation</guid>
-            <pubDate>Fri, 25 Sep 2020 10:50:00 GMT</pubDate>
+            <title><![CDATA[Looking back on the 2026 midterms]]></title>
+            <link>https://www.anthropic.com/research/2026-midterms</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/2026-midterms</guid>
+            <pubDate>Mon, 09 Mar 2020 17:16:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wellbeing and AI use: A study of 2,000 Claude users]]></title>
+            <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+            <pubDate>Wed, 12 Feb 2020 17:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Migrating our Messages API to Rust]]></title>
+            <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+            <pubDate>Tue, 14 Apr 2020 00:32:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Working with AI]]></title>
+            <link>https://www.anthropic.com/research/working-with-ai</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/working-with-ai</guid>
+            <pubDate>Wed, 15 Jan 2020 20:05:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Claude solves two open problems in the physics of black holes]]></title>
+            <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/claude-black-hole-physics</guid>
+            <pubDate>Sat, 08 Aug 2020 18:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Updating our coordinated vulnerability disclosure policy timelines]]></title>
+            <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</guid>
+            <pubDate>Thu, 12 Nov 2020 22:58:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Building strong safety evaluations]]></title>
@@ -255,100 +352,22 @@
             <pubDate>Sun, 26 Jan 2020 18:34:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[AI for scientific discovery: How researchers use Claude]]></title>
+            <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/how-researchers-use-claude</guid>
+            <pubDate>Fri, 28 Feb 2020 18:41:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Investigating vault particles with Claude]]></title>
+            <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
+            <pubDate>Tue, 08 Dec 2020 06:29:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Progress on provable inference for large language models]]></title>
             <link>https://www.anthropic.com/research/provable-inference</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
             <pubDate>Wed, 08 Jan 2020 06:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Early progress on accelerating drug development with Claude]]></title>
-            <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
-            <pubDate>Sat, 26 Sep 2020 10:46:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[An alignment assessment of the UK AISI cybertesting incident]]></title>
-            <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
-            <pubDate>Sat, 04 Apr 2020 20:57:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Claude designed protein binders against scorpion neurotoxins]]></title>
-            <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-            <pubDate>Sun, 27 Dec 2020 10:45:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Working at the frontier shapes expectations for the future]]></title>
-            <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
-            <pubDate>Mon, 10 Feb 2020 13:57:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How employment is changing at Anthropic]]></title>
-            <link>https://www.anthropic.com/research/employment-at-anthropic</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/employment-at-anthropic</guid>
-            <pubDate>Wed, 29 Jul 2020 16:21:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The AI expectations gap]]></title>
-            <link>https://www.anthropic.com/research/ai-expectations-gap</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/ai-expectations-gap</guid>
-            <pubDate>Mon, 05 Oct 2020 03:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Designing more efficient quantum circuits with Claude]]></title>
-            <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-            <pubDate>Mon, 10 Aug 2020 21:35:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Redesigning source control at Anthropic]]></title>
-            <link>https://www.anthropic.com/research/redesigning-source-control</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
-            <pubDate>Sun, 23 Feb 2020 20:53:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Investigating unintended model actions in our evaluations and internal use]]></title>
-            <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
-            <pubDate>Sun, 28 Jun 2020 19:11:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The missing map of the sky]]></title>
-            <link>https://www.anthropic.com/research/the-missing-map-of-the-sky</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/the-missing-map-of-the-sky</guid>
-            <pubDate>Mon, 07 Dec 2020 03:13:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Claude-shaped science]]></title>
-            <link>https://www.anthropic.com/research/claude-shaped-science</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-shaped-science</guid>
-            <pubDate>Mon, 13 Jul 2020 04:37:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What work can robots do?]]></title>
-            <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/what-work-can-robots-do</guid>
-            <pubDate>Sat, 06 Jun 2020 17:03:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What do you want from AI?]]></title>
-            <link>https://www.anthropic.com/research/your-thoughts-on-ai</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/your-thoughts-on-ai</guid>
-            <pubDate>Tue, 15 Sep 2020 11:43:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Project Swap: What happens when agents trade for us?]]></title>
-            <link>https://www.anthropic.com/research/project-swap</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/project-swap</guid>
-            <pubDate>Mon, 27 Jan 2020 23:23:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Claude discovers a novel enzyme system with CRISPR-like repeats]]></title>
-            <link>https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</guid>
-            <pubDate>Thu, 21 May 2020 16:55:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

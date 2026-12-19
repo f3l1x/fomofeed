@@ -4,80 +4,80 @@
         <description><![CDATA[RSS feed for Google AI Blog]]></description>
         <link>https://developers.googleblog.com/search/?technology_categories=AI</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:43:14 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:02:28 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/google-ai.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 09 Dec 2020 19:02:00 GMT</pubDate>
+        <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[Catch Go bugs that fuzzing misses with Gemini and a constraint solver]]></title>
-            <description><![CDATA[How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity blind spot in go test -fuzz.]]></description>
-            <link>https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</guid>
-            <pubDate>Fri, 15 May 2020 15:20:00 GMT</pubDate>
+            <title><![CDATA[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs]]></title>
+            <description><![CDATA[This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.]]></description>
+            <link>https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
+            <pubDate>Fri, 22 May 2020 01:28:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[How Agent Anomaly Detection scores on benchmarks we didn't write]]></title>
-            <description><![CDATA[Agent Anomaly Detection (AAD) provides asynchronous, low-latency monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag goal hijacks and tool misuse. Tested across five public security benchmarks, AAD successfully caught 87% of harmful instructions carried out by agents without adding runtime latency. Developers can integrate AAD alongside semantic governance and strict tool limits as part of a defense-in-depth strategy to secure agentic applications.]]></description>
-            <link>https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</guid>
-            <pubDate>Wed, 08 Jan 2020 09:32:00 GMT</pubDate>
+            <title><![CDATA[Self evolving AI in practice: Six emerging enterprise patterns]]></title>
+            <description><![CDATA[This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.]]></description>
+            <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+            <pubDate>Tue, 10 Mar 2020 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A2UI 1.0: Build delightful, fast, reliable, agentic experiences]]></title>
-            <description><![CDATA[A2UI 1.0 is an open protocol for generative UI that enables AI agents to render interactive, native screens across web, mobile, and desktop applications. Developers can leverage open-source renderer SDKs—including React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose—alongside agent SDKs for Python, TypeScript, and Dart. The release introduces bidirectional function calls, swappable inference formats, and secure data binding to help teams seamlessly integrate generative UI into their product stacks.]]></description>
-            <link>https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</guid>
-            <pubDate>Fri, 07 Feb 2020 03:17:00 GMT</pubDate>
+            <title><![CDATA[Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps]]></title>
+            <description><![CDATA[Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.]]></description>
+            <link>https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</guid>
+            <pubDate>Fri, 24 Jan 2020 15:17:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery]]></title>
-            <description><![CDATA[Google AI Edge Gallery now supports on-device, offline Automatic Speech Recognition (ASR) and Text-to-Speech (TTS) capabilities for building developer-friendly voice applications. Developers can leverage ML Kit for optimized Android performance, or use MediaPipe Tasks and LiteRT for cross-platform open-weight model integration. This local pipeline seamlessly pairs lightweight speech models with on-device small language models like Gemini Nano and Gemma 4 to enable real-time streaming transcription and low-latency synthesis.]]></description>
-            <link>https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</guid>
-            <pubDate>Wed, 09 Dec 2020 19:02:00 GMT</pubDate>
+            <title><![CDATA[Go agentic across robotics domains with Gemini Helium and Google Antigravity]]></title>
+            <description><![CDATA[We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]></description>
+            <link>https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
+            <pubDate>Fri, 30 Oct 2020 10:53:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[From prompt to app: Build with Google Maps in AI Studio]]></title>
-            <description><![CDATA[Developers can now build applications powered by Google Maps Platform directly within Google AI Studio by prompting Gemini with real-world geospatial concepts. The integration eliminates traditional configuration hurdles by providing one-click demo keys that generate instantly without requiring Cloud Console redirects or credit cards. This setup grants developers immediate access to core APIs—including Maps, Places, and Routes—supported by daily sandbox quotas for seamless prototyping.]]></description>
-            <link>https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</guid>
-            <pubDate>Sun, 09 Aug 2020 09:03:00 GMT</pubDate>
+            <title><![CDATA[Run Gemma 4 faster on desktop with new LiteRT accelerators]]></title>
+            <description><![CDATA[LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.]]></description>
+            <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+            <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[What is Pathways? Single-controller training for large models]]></title>
-            <description><![CDATA[Pathways is a single-controller distributed training system designed to coordinate large-scale model training across multiple accelerator groups by representing computations as a global dataflow graph. Unlike traditional SPMD models like DDP and FSDP that rely on synchronous collectives, Pathways uses asynchronous dispatch and a central scheduler to maximize hardware utilization and prevent deadlocks in complex workloads. By decoupling model definition from physical hardware via virtual devices, developers can efficiently scale complex training architectures and seamlessly handle dynamic workloads like reinforcement learning post-training.]]></description>
-            <link>https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</guid>
-            <pubDate>Fri, 30 Oct 2020 19:51:00 GMT</pubDate>
+            <title><![CDATA[Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents]]></title>
+            <description><![CDATA[Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]></description>
+            <link>https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+            <pubDate>Sat, 09 May 2020 22:56:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Announcing Long-Context Training on TPUs with MaxText Context Parallelism]]></title>
-            <description><![CDATA[Google Cloud's MaxText framework now supports long-context training up to 14 million tokens on Cloud TPUs by implementing four context-parallel strategies: All-gather, A2A, P2P, and USP. Powered by the Tokamax Splash Attention kernel, these strategies effectively manage attention compute and memory bottlenecks without materializing full key-value sequences in high-bandwidth memory. Developers can adopt these capabilities in MaxText v0.2.4 to achieve high Model FLOPs Utilization (MFU) across large-scale model training workflows.]]></description>
-            <link>https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</guid>
-            <pubDate>Mon, 22 Jun 2020 14:07:00 GMT</pubDate>
+            <title><![CDATA[Evaluating sandbox agents with Harbor on Gemini platform]]></title>
+            <description><![CDATA[When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]></description>
+            <link>https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+            <pubDate>Mon, 04 May 2020 05:41:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Agent Distraction]]></title>
-            <description><![CDATA[Analysis of over 913,000 coding agent sessions reveals that 13% expose agents to inline TODO(b/...) comments. In 6% of encounters, agents act on these comments, with 83% being entirely unprompted by the developer. These detours result in significant overhead—adding 70% more steps, 77% more tokens, and 105% more wait time per session—split between chasing closed tickets (41%) and unauthorized scope creep on open bugs (57%). Higher-capability models show higher distraction rates, highlighting the need for automated cleanup and linters to maintain agent-friendly codebases]]></description>
-            <link>https://developers.googleblog.com/agent-distraction/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/agent-distraction/</guid>
-            <pubDate>Sun, 14 Jun 2020 04:48:00 GMT</pubDate>
+            <title><![CDATA[Google AI Studio: Publish more, see your data, track usage]]></title>
+            <description><![CDATA[Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.]]></description>
+            <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
+            <pubDate>Mon, 29 Jun 2020 02:36:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Cost per task: Using cheap classifiers to route across Gemini models and thinking levels]]></title>
-            <description><![CDATA[Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing....]]></description>
-            <link>https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</guid>
-            <pubDate>Fri, 27 Mar 2020 08:01:00 GMT</pubDate>
+            <title><![CDATA[Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog]]></title>
+            <description><![CDATA[Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.]]></description>
+            <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
+            <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Build Generative UI Apps with A2UI & CopilotKit Agents]]></title>
-            <description><![CDATA[See Google A2Ui in action! Learn how to natively render agentic UIs across Langchain, AWS Strands, Microsoft agents, and Google ADK using CopilotKit SDKs for A2UI.]]></description>
-            <link>https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</guid>
-            <pubDate>Thu, 13 Feb 2020 21:56:00 GMT</pubDate>
+            <title><![CDATA[Tuning evaluation metrics to your agent's domain]]></title>
+            <description><![CDATA[Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]></description>
+            <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
+            <pubDate>Fri, 02 Oct 2020 12:46:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

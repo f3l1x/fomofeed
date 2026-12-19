@@ -4,16 +4,79 @@
         <description><![CDATA[All Ollama feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:45:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/ollama.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 10 Nov 2026 22:25:00 GMT</pubDate>
+        <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
+            <title><![CDATA[v0.40.25]]></title>
+            <description><![CDATA[## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 * mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/20661 * llama.cpp: version bump b13494 by @pdevine in https://github.com/ollama/ollama/pull/20676 * Add muse-glimmer-1.5 by @pdevine in https://github.com/ollama/ollama/pull/20680 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+            <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.24]]></title>
+            <description><![CDATA[## MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. ## What's Changed * Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 * ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 * More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 * Qwen models no longer return an error when a reply contains a malformed tool call and no tools were requested by @jaingaurav in #20597 * Fixed a crash when loading Qwen4 with a draft model on Apple silicon by @jaingaurav in #20592 * Better memory tracking on macOS by @Lanqiao-Luca in #19897 * Updated dependencies by @pdevine in #20635 ## New Contributors * @Sampsonyu made their first contribution in https://github.com/ollama/ollama/pull/20564 * @Lanqiao-Luca made their first contribution in https://github.com/ollama/ollama/pull/19897 * @jayd609 made their first contribution in https://github.com/ollama/ollama/pull/20606 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.23...v0.40.24-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24</guid>
+            <pubDate>Thu, 17 Dec 2026 22:05:01 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.23]]></title>
+            <description><![CDATA[## Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ## Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. Note: clef-2 is supported on Apple silicon in this release. Semantic Router Labs' d3.1-nano is now supported locally in Ollama. It is a 2.2B decision model that answers multiple-choice, yes-or-no and rating questions about text and images. It is a 2.6 GB download. ## What's Changed * Faster Qwen4, Qwen3.8 Flash Next, Qwen 3.6 and Qwen 3.5 on Apple silicon by @dhiltgen in #20340, #20342 and #20343 * GGUF models now report an error when a reply is cut off, instead of showing it as complete by @milennalim in #20107 * Better tool calling with Nemotron Bolt models by @pdevine in #20464 * SDKs generated from the OpenAPI spec now include timing and token counts for chat streams by @ltianyi992 in #16218 * New docs for audio transcription, Teams and API error codes by @anra8571 in #20369, #20395 and #20368 * Updated MLX and llama.cpp by @dhiltgen in #20488 and #20489 ## New Contributors * @ltianyi992 made their first contribution in https://github.com/ollama/ollama/pull/16218 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.22...v0.40.23-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.23</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23</guid>
+            <pubDate>Mon, 14 Dec 2026 20:48:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.22]]></title>
+            <description><![CDATA[## Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt. Paging is automatic and bounded: unused conversations expire after 24 hours and can use up to 10% of the filesystem, while Ollama keeps at least 5% of the disk free. To change the size, expiration, or location, or to turn paging off, see the FAQ. ## DeepSeek V4.1 Flash DeepSeek's deepseek-v4.1-flash is now supported locally in Ollama on Apple hardware. It is a multimodal mixture-of-experts model with a one-million-token context window, and requires at least 300 GB of VRAM. (512G Mac Studio recommended) ## What's Changed - Inkling 2 Mini performance improvements on MLX - Improved concurrency performance for drafting models on MLX - MLX models now honor stop sequences, ending generation at the first match with done reason stop - The Go SDK and desktop app report an interruption when a chat or generate stream ends before done, instead of showing a truncated reply as complete - ollama run now sets thinking levels from the model's capabilities, so Qwen4 offers off, low, high, and xhigh - ollama launch with Claude now uses the context size Ollama allocated for automatically sized local models - EmbeddingGemma 2 image embeddings now use the reference 280-token budget, improving their similarity to the original model - Malformed registry responses can no longer crash the server during pull or push - Molmo 3 ends the turn instead of generating to the token limit when a chat reply starts a pointing response - The desktop app's chat sidebar opens immediately with long histories - Added B300 (sm103) support to the Windows CUDA build, and updated MLX and llama.cpp **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.21...v0.40.22]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
+            <pubDate>Sat, 05 Dec 2026 16:41:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.21]]></title>
+            <description><![CDATA[## Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. ## What's Changed * build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com/ollama/ollama/pull/20138 * llama.cpp: version bump b12973 by @dhiltgen in https://github.com/ollama/ollama/pull/20145 * docs: document licenses field in show api by @mintlify[bot] in https://github.com/ollama/ollama/pull/20125 ## New Contributors * @mintlify[bot] made their first contribution in https://github.com/ollama/ollama/pull/20125 * @sarahwu185 made their first contribution in https://github.com/ollama/ollama/pull/20138 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.20...v0.40.21-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.21</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.21</guid>
+            <pubDate>Fri, 04 Dec 2026 03:20:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.20]]></title>
+            <description><![CDATA[## Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ## Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131. Note: Molmo 3 is supported on Apple silicon in this release. Support for other platforms is coming. ## What's Changed - Chats on Apple silicon now retain restore points by @jmorganca in #20012 - Faster Inkling speculative decoding for batched requests on Apple silicon by @dhiltgen in #20016 - Gemma 4 now respects larger image budgets by @jaingaurav in #20054 - Gemma 4 tool calls changes by @milennalim in #20049 and #20046 - ollama launch claude fixed local model context limits by @hoyyeva in #17058 - ollama show multiple licenses by @dhiltgen in #20106 - OpenAI-compatible completion endpointschanges by @milennalim in #20077 #20105 and #20080 - Updated MLX and llama.cpp by @pdevine in #19953 and @dhiltgen in #20086 and #20088 ## New Contributors - @milennalim made their first contribution in #20049 ## Full Changelog: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.20</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20</guid>
+            <pubDate>Sat, 28 Nov 2026 23:06:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.19]]></title>
+            <description><![CDATA[## What's Changed * inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in https://github.com/ollama/ollama/pull/19881 * mlxrunner: compact Engram history buffers by @pdevine in https://github.com/ollama/ollama/pull/19913 * bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19917 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.18...v0.40.19-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.19</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.19</guid>
+            <pubDate>Thu, 26 Nov 2026 17:52:02 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[v0.40.18]]></title>
+            <description><![CDATA[## What's Changed * mlx: fuse Inkling residual mixing on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/19808 * mlxrunner: share tensor helpers and model setup across architectures by @jaingaurav in https://github.com/ollama/ollama/pull/19805 * llama.cpp: version bump b12651 + remove jetpack5 support by @pdevine in https://github.com/ollama/ollama/pull/19865 * inkling2: faster Metal decode, prefill and draft rounds by @dhiltgen in https://github.com/ollama/ollama/pull/19843 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.17...v0.40.18-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.18</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.18</guid>
+            <pubDate>Tue, 24 Nov 2026 04:18:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Making open models work for long-horizon agentic workloads]]></title>
+            <description><![CDATA[Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.]]></description>
+            <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
+            <guid isPermaLink="false">https://ollama.com/blog/open-models-long-horizon-agents</guid>
+            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[v0.40.17]]></title>
-            <description><![CDATA[## What's Changed * Improve ChatGPT CLI restore and graceful restart by @hoyyeva in https://github.com/ollama/ollama/pull/19583 * cmd/launch: use thinking metadata for OpenCode settings by @hoyyeva in https://github.com/ollama/ollama/pull/19409 * llm: use mmap for Vulkan integrated GPUs by @dhiltgen in https://github.com/ollama/ollama/pull/19640 * rpreslar4765/Ollama by @rpreslar4765 in https://github.com/ollama/ollama/pull/17163 * mlx: support concurrent generation by @dhiltgen in https://github.com/ollama/ollama/pull/19197 * llama.cpp: version bump b12257 by @dhiltgen in https://github.com/ollama/ollama/pull/19646 * MLX, MLX-C: version bump by @dhiltgen in https://github.com/ollama/ollama/pull/19647 ## New Contributors * @rpreslar4765 made their first contribution in https://github.com/ollama/ollama/pull/17163 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.16...v0.40.17-rc0]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.17-rc0</guid>
+            <description><![CDATA[## Inkling 2 Mini Inkling 2 Mini from Thinking Machines is a 26B parameter model with 5.4B active. Its looped layers give it more computation per token than its size suggests, and it still fits on a Mac at about 20GB. It handles text and images, tool calls, and thinking, and scores 79.2% on SWE-Bench Verified). Note: inkling-2-mini is supported on Apple silicon only in this release. PC support will follow in an upcoming release. ## What's Changed - ollama launch claude supports Claude Code's deferred tool loading, so MCP tools are loaded when needed instead of all at once - Ollama on Apple silicon now serves multiple requests at once. - ollama launch opencode sets thinking options from the model's metadata - ollama launch pi refreshes Pi's model list after sign-in and passes along prompt arguments - ollama launch chatgpt --restore asks before switching an active profile and preserves existing settings and chat history; quitting ChatGPT yourself now lets it exit through its own quit prompt - Running ollama with no arguments in a non-interactive shell prints help instead of erroring - Ctrl+C or Ctrl+G while in a multiline """ block leaves multiline mode instead of swallowing the next line - Changing the context shift setting no longer reloads the model - Vulkan now uses mmap for integrated GPUs, fixing Failed to allocate pinned memory load failures on shared-memory GPUs - On Windows iGPUs, partially offloaded models no longer fail to allocate the KV cache - Tool definitions passed through the API keep JSON schema keywords Ollama doesn't model instead of dropping them - Disabling thinking now maps to the model's lowest supported reasoning level rather than being ignored - Source builds can use prebuilt MLX-C and XGrammar binaries **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.16...v0.40.17-rc3]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.17</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.17</guid>
             <pubDate>Tue, 10 Nov 2026 22:25:00 GMT</pubDate>
         </item>
         <item>
@@ -766,13 +829,6 @@
             <pubDate>Thu, 26 Feb 2026 22:41:34 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[v0.17.1]]></title>
-            <description><![CDATA[## What's Changed * Nemotron architecture support in Ollama's engine * MLX engine now has improved memory usage * Ollama's app will now allow models that support tools to use web search capabilities * Improved LFM2 and LFM2.5 models in Ollama's engine * ollama create will no longer default to affine quantization for unquantized models when using the MLX engine * Added configuration for disabling automatic update downloading **Full Changelog**: https://github.com/ollama/ollama/compare/v0.17.0...v0.17.1]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.17.1</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.17.1</guid>
-            <pubDate>Tue, 24 Feb 2026 15:00:28 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[The simplest and fastest way to setup OpenClaw]]></title>
             <description><![CDATA[Setup OpenClaw in under two minutes with a single Ollama command.]]></description>
             <link>https://ollama.com/blog/openclaw-tutorial</link>
@@ -780,60 +836,11 @@
             <pubDate>Sun, 22 Feb 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[v0.17.0]]></title>
-            <description><![CDATA[## OpenClaw OpenClaw can now be installed and configured automatically via Ollama, making it the easiest way to get up and running with OpenClaw with open models like Kimi-K2.5, GLM-5, and Minimax-M2.5. ### Get started ollama launch openclaw ### Web search in OpenClaw When using cloud models, websearch is enabled - allowing OpenClaw to search the internet. ## What's Changed * Improved tokenizer performance * Ollama's macOS and Windows apps will now default to a context length based on available VRAM ## New Contributors * @natl-set made their first contribution in https://github.com/ollama/ollama/pull/14322 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.16.3...v0.17.0]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.17.0</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.17.0</guid>
-            <pubDate>Sat, 21 Feb 2026 06:40:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.16.3]]></title>
-            <description><![CDATA[## What's Changed * New ollama launch cline added for the Cline CLI * ollama launch will now always show the model picker * Added Gemma 3, Llama and Qwen 3 architectures to MLX runner ## New Contributors * @hellosaumil made their first contribution in https://github.com/ollama/ollama/pull/14271 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.16.2...v0.16.3]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.16.3</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.16.3</guid>
-            <pubDate>Thu, 19 Feb 2026 22:11:27 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Subagents and web search in Claude Code]]></title>
             <description><![CDATA[Ollama now supports subagents and web search in Claude Code.]]></description>
             <link>https://ollama.com/blog/web-search-subagents-claude-code</link>
             <guid isPermaLink="false">https://ollama.com/blog/web-search-subagents-claude-code</guid>
             <pubDate>Sun, 15 Feb 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.16.2]]></title>
-            <description><![CDATA[## What's Changed * ollama launch claude now supports searching the web when using :cloud models * Fixed rendering issue when running ollama in PowerShell * New setting in Ollama's app makes it easier to disable cloud models for sensitive and private tasks where data cannot leave your computer. For Linux or when running ollama serve manually, set OLLAMA_NO_CLOUD=1. * Fixed issue where experimental image generation models would not run in 0.16.0 and 0.16.1 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.16.1...v0.16.2-rc0]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.16.2</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.16.2</guid>
-            <pubDate>Sat, 14 Feb 2026 08:43:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.16.1]]></title>
-            <description><![CDATA[## What's Changed * Installing Ollama via the curl install script on macOS will now only prompt for your password if its required * Installing Ollama via the iem install script in Windows will now show progress * Image generation models will now respect the OLLAMA_LOAD_TIMEOUT variable **Full Changelog**: https://github.com/ollama/ollama/compare/v0.16.0...v0.16.1]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.16.1</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.16.1</guid>
-            <pubDate>Thu, 12 Feb 2026 23:40:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.16.0]]></title>
-            <description><![CDATA[## New models * GLM-5: A strong reasoning and agentic model from Z.ai with 744B total parameters (40B active), built for complex systems engineering and long-horizon tasks. * MiniMax-M2.5: a new state-of-the-art large language model designed for real-world productivity and coding tasks. ## New ollama The new ollama command makes it easy to launch your favorite apps with models using Ollama ## What's Changed * Launch Pi with ollama launch pi * Improvements to Ollama's MLX runner to support GLM-4.7-Flash * Ctrl+G will now allow for editing text prompts in a text editor when running a model **Full Changelog**: https://github.com/ollama/ollama/compare/v0.15.6...v0.16.0]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.16.0</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.16.0</guid>
-            <pubDate>Thu, 12 Feb 2026 01:19:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.15.6]]></title>
-            <description><![CDATA[## What's Changed * Fixed context limits when running ollama launch droid * ollama launch will now download missing models instead of erroring * Fixed bug where ollama launch claude would cause context compaction when providing images **Full Changelog**: https://github.com/ollama/ollama/compare/v0.15.5...v0.15.6]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.15.6</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.15.6</guid>
-            <pubDate>Sat, 07 Feb 2026 03:58:40 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.15.5]]></title>
-            <description><![CDATA[## New models - Qwen3-Coder-Next: a coding-focused language model from Alibaba's Qwen team, optimized for agentic coding workflows and local development. - GLM-OCR: GLM-OCR is a multimodal OCR model for complex document understanding, built on the GLM-V encoder–decoder architecture. ## Improvements to ollama launch * ollama launch can now be provided arguments, for example ollama launch claude -- --resume * ollama launch will now work run subagents when using ollama launch claude * Ollama will now set context limits for a set of models when using ollama launch opencode ## What's Changed * Sub-agent support for ollama launch for planning, deep research, and similar tasks * ollama signin will now open a browser window to make signing in easier * Ollama will now default to the following context lengths based on VRAM: * < 24 GiB VRAM: 4,096 context * 24-48 GiB VRAM: 32,768 context * >= 48 GiB VRAM: 262,144 context * GLM-4.7-Flash support on Ollama's experimental MLX engine * ollama signin will now open the browser to the connect page * Fixed off by one error when using num_predict in the API * Fixed issue where tokens from a previous sequence would be returned when hitting num_predict ## New Contributors * @avukmirovich made their first contribution in https://github.com/ollama/ollama/pull/13934 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.15.4...v0.15.5]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.15.5</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.15.5</guid>
-            <pubDate>Tue, 03 Feb 2026 01:21:21 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[OpenClaw]]></title>

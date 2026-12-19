@@ -4,11 +4,305 @@
         <description><![CDATA[All Google feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:45:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/google.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Tue, 10 Nov 2026 21:17:07 GMT</pubDate>
+        <pubDate>Fri, 18 Dec 2026 01:11:33 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Release v0.76.0-nightly.20261218.gd2cc59adf]]></title>
+            <description><![CDATA[## What's Changed * fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835 * fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893 * fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894 * fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30909 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261218.gd2cc59adf</guid>
+            <pubDate>Fri, 18 Dec 2026 01:11:33 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-preview.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick 34a994f to release/v0.75.0-preview.0-pr-30864 to patch version v0.75.0-preview.0 and create version 0.75.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30907 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-preview.0...v0.75.0-preview.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.1</guid>
+            <pubDate>Thu, 17 Dec 2026 20:53:56 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.74.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick 34a994f to release/v0.74.0-pr-30864 to patch version v0.74.0 and create version 0.74.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30908 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0...v0.74.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.1</guid>
+            <pubDate>Thu, 17 Dec 2026 20:49:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.76.0-nightly.20261217.g34a994f4e]]></title>
+            <description><![CDATA[## What's Changed * fix(core): make older tool response collapsing idempotent and batch-gated by @whosedream in https://github.com/google-gemini/gemini-cli/pull/30597 * fix(ci): scope linter cache by runtime and ignore .gemini-linters by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30871 * fix(core): fail closed on unclosed untrusted_context tags and preserve delimiters on truncation by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30870 * fix(core,cli): add directory content signatures and filter CLI-managed files during extension copy by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30864 ## New Contributors * @whosedream made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30597 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261216.g92fd5619b...v0.76.0-nightly.20261217.g34a994f4e]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e</guid>
+            <pubDate>Thu, 17 Dec 2026 01:16:32 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.76.0-nightly.20261216.g92fd5619b]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852 * Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853 * chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30854 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261215.ga637190d5...v0.76.0-nightly.20261216.g92fd5619b]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b</guid>
+            <pubDate>Wed, 16 Dec 2026 01:12:04 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.74.0]]></title>
+            <description><![CDATA[## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594 * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629 * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672 * fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836 ## New Contributors * @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0...v0.74.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0</guid>
+            <pubDate>Tue, 15 Dec 2026 21:16:30 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-preview.0]]></title>
+            <description><![CDATA[## What's Changed * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695 * Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693 * Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694 * fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713 * fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711 * fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088 * fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712 * fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737 * fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731 * fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722 * fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750 * fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760 * fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748 * fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802 * fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738 * fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736 ## New Contributors * @Neal006 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30088 * @ssabat94 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30736 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0-preview.1...v0.75.0-preview.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.0</guid>
+            <pubDate>Tue, 15 Dec 2026 21:05:24 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261215.ga637190d5]]></title>
+            <description><![CDATA[## What's Changed * fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802 * fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738 * fix(core,cli): include bounded sanitized subagent context in /bug reports by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30736 ## New Contributors * @ssabat94 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30736 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261214.g1ae374fd5...v0.75.0-nightly.20261215.ga637190d5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5</guid>
+            <pubDate>Tue, 15 Dec 2026 01:21:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.74.0-preview.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.74.0-preview.0...v0.74.0-preview.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1</guid>
+            <pubDate>Tue, 15 Dec 2026 00:47:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261214.g1ae374fd5]]></title>
+            <description><![CDATA[## What's Changed * fix(core): align shell comment and line-continuation parsing with bash word boundaries by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30748 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261213.g2ecf9dce4...v0.75.0-nightly.20261214.g1ae374fd5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261214.g1ae374fd5</guid>
+            <pubDate>Mon, 14 Dec 2026 01:16:10 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261213.g2ecf9dce4]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261212.g2ecf9dce4...v0.75.0-nightly.20261213.g2ecf9dce4]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261213.g2ecf9dce4</guid>
+            <pubDate>Sun, 13 Dec 2026 01:28:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261212.g2ecf9dce4]]></title>
+            <description><![CDATA[## What's Changed * fix(core): stop InvalidStream and hook-terminated turns from falling through to checkNextSpeaker by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30731 * fix(core): recognize symlinked agent markdown files by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30722 * fix(core): skip unrecognized non-numeric lines in background PID parsing by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30750 * fix(core,cli): validate Vertex region format and workspace .env loading by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30760 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261211.g3b93d2ada...v0.75.0-nightly.20261212.g2ecf9dce4]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261212.g2ecf9dce4</guid>
+            <pubDate>Sat, 12 Dec 2026 01:16:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261211.g3b93d2ada]]></title>
+            <description><![CDATA[## What's Changed * fix(core): keep error reports out of the shared temp directory by @Neal006 in https://github.com/google-gemini/gemini-cli/pull/30088 * fix(core): preserve literal backslashes in POSIX paths during normalization by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30712 * fix(core): harden wrapped Git policy checks and Git safety classifiers by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30737 ## New Contributors * @Neal006 made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30088 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.75.0-nightly.20261210.g35ffa2f5c...v0.75.0-nightly.20261211.g3b93d2ada]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261211.g3b93d2ada</guid>
+            <pubDate>Fri, 11 Dec 2026 01:33:36 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.75.0-nightly.20261210.g35ffa2f5c]]></title>
+            <description><![CDATA[## What's Changed * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695 * Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693 * Changelog for v0.73.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30694 * fix(cli): warn on unsupported SessionStart compact matcher in migrate by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30713 * fix(core,cli): require HTTPS in GoogleCredentialProvider and exclude proxy/TLS env vars from workspace .env loading by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30711 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261209.g47337ee16...v0.75.0-nightly.20261210.g35ffa2f5c]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261210.g35ffa2f5c</guid>
+            <pubDate>Thu, 10 Dec 2026 01:25:41 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261209.g47337ee16]]></title>
+            <description><![CDATA[## What's Changed * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261208.g1de1add13...v0.73.0-nightly.20261209.g47337ee16]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261209.g47337ee16</guid>
+            <pubDate>Wed, 09 Dec 2026 01:26:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426 * chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428 * fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390 * fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448 * fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451 * fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441 * fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454 * fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493 * fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568 ## New Contributors * @azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.1...v0.73.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0</guid>
+            <pubDate>Tue, 08 Dec 2026 22:45:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.74.0-preview.0]]></title>
+            <description><![CDATA[## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594 * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629 * chore(docker): omit global npm/npx from default sandbox image and document opt-in by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30672 ## New Contributors * @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-preview.2...v0.74.0-preview.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.0</guid>
+            <pubDate>Tue, 08 Dec 2026 22:33:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261208.g1de1add13]]></title>
+            <description><![CDATA[## What's Changed * chore(gcp): tag superseded sandbox images with update-available lifecycle tags by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30629 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261207.g8ba1fdb29...v0.73.0-nightly.20261208.g1de1add13]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261208.g1de1add13</guid>
+            <pubDate>Tue, 08 Dec 2026 01:25:09 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.72.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30593 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0...v0.72.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.1</guid>
+            <pubDate>Mon, 07 Dec 2026 09:17:40 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261207.g8ba1fdb29]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261206.g8ba1fdb29...v0.73.0-nightly.20261207.g8ba1fdb29]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29</guid>
+            <pubDate>Mon, 07 Dec 2026 01:17:52 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261206.g8ba1fdb29]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261205.g8ba1fdb29...v0.73.0-nightly.20261206.g8ba1fdb29]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261206.g8ba1fdb29</guid>
+            <pubDate>Sun, 06 Dec 2026 01:17:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261205.g8ba1fdb29]]></title>
+            <description><![CDATA[## What's Changed * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 * chore(deps): update workspace dependencies and sandbox runtime pins by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30594 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261204.gd2d10b90a...v0.73.0-nightly.20261205.g8ba1fdb29]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261205.g8ba1fdb29</guid>
+            <pubDate>Sat, 05 Dec 2026 01:19:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261204.gd2d10b90a]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261203.gd2d10b90a...v0.73.0-nightly.20261204.gd2d10b90a]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a</guid>
+            <pubDate>Fri, 04 Dec 2026 01:22:17 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261203.gd2d10b90a]]></title>
+            <description><![CDATA[## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 ## New Contributors * @sanvisasanapuri made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30415 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261202.ge98c23e8a...v0.73.0-nightly.20261203.gd2d10b90a]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a</guid>
+            <pubDate>Thu, 03 Dec 2026 01:23:03 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.72.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380 * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370 * fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376 * fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389 * fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420 * fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30565 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.1...v0.72.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0</guid>
+            <pubDate>Wed, 02 Dec 2026 05:40:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-preview.2]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426 * chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428 * fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390 * fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448 * fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451 * fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441 * fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454 * fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493 * fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568 ## New Contributors * @azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0-preview.1...v0.73.0-preview.2]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-preview.2</guid>
+            <pubDate>Wed, 02 Dec 2026 05:25:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261202.ge98c23e8a]]></title>
+            <description><![CDATA[## What's Changed * fix(core,cli): consistently support GOOGLE_CLOUD_PROJECT_ID fallback by @azarmajd in https://github.com/google-gemini/gemini-cli/pull/30493 * fix(acp): implement session/close and advertise capability by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30568 ## New Contributors * @azarmajd made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30493 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261201.g60f8082b1...v0.73.0-nightly.20261202.ge98c23e8a]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261202.ge98c23e8a</guid>
+            <pubDate>Wed, 02 Dec 2026 01:28:24 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.72.0-preview.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick 14459de to release/v0.72.0-preview.0-pr-30390 to patch version v0.72.0-preview.0 and create version 0.72.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30565 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.72.0-preview.0...v0.72.0-preview.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.1</guid>
+            <pubDate>Tue, 01 Dec 2026 20:12:13 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261201.g60f8082b1]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.73.0-nightly.20261130.g60f8082b1...v0.73.0-nightly.20261201.g60f8082b1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261201.g60f8082b1</guid>
+            <pubDate>Tue, 01 Dec 2026 01:36:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.73.0-nightly.20261130.g60f8082b1]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.71.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30426 * chore(release): bump version to 0.73.0-nightly.20261123.gaafdfdfb5 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30428 * fix(core): quote IDE CLI command path on Windows for cmd.exe by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30390 * fix(core): normalize hook command names with leading environment variable assignments by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30448 * fix(core): inspect shell wrapper variants for command substitution and policy checks by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30451 * fix(cli): cover all extension content in install and update consent by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30441 * fix(core): enforce origin consistency and display endpoint origin in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30454 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261124.gaafdfdfb5...v0.73.0-nightly.20261130.g60f8082b1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261130.g60f8082b1</guid>
+            <pubDate>Mon, 30 Nov 2026 19:19:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.1]]></title>
+            <description><![CDATA[## What's Changed * fix(patch): cherry-pick aafdfdf to release/v0.71.0-pr-30420 to patch version v0.71.0 and create version 0.71.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30429 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0...v0.71.1]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.1</guid>
+            <pubDate>Tue, 24 Nov 2026 03:50:24 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361 * chore(release): bump version to 0.71.0-nightly.20261118.g615d6bc8c by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30366 * Changelog for v0.69.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30365 * fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30334 * chore(gcp): push development worker to private artifact registry by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30319 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.70.0...v0.71.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0</guid>
+            <pubDate>Tue, 24 Nov 2026 01:16:44 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-nightly.20261124.gaafdfdfb5]]></title>
+            <description><![CDATA[## What's Changed * fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261123.geecccfcd5...v0.71.0-nightly.20261124.gaafdfdfb5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261124.gaafdfdfb5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261124.gaafdfdfb5</guid>
+            <pubDate>Tue, 24 Nov 2026 01:13:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.72.0-preview.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380 * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370 * fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376 * fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389 * fix(a2a-server): enforce bearer token authentication and request input validation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30420 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-preview.0...v0.72.0-preview.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.72.0-preview.0</guid>
+            <pubDate>Tue, 24 Nov 2026 00:34:15 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-nightly.20261123.geecccfcd5]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261122.geecccfcd5...v0.71.0-nightly.20261123.geecccfcd5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261123.geecccfcd5</guid>
+            <pubDate>Mon, 23 Nov 2026 01:21:53 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-nightly.20261122.geecccfcd5]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261121.geecccfcd5...v0.71.0-nightly.20261122.geecccfcd5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261122.geecccfcd5</guid>
+            <pubDate>Sun, 22 Nov 2026 01:20:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-nightly.20261121.geecccfcd5]]></title>
+            <description><![CDATA[## What's Changed * fix(cli): expand Windows home-relative paths using tilde and backslash by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30376 * fix(cli): resume most recently active session instead of most recently started by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30389 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.71.0-nightly.20261120.gd4cb1713f...v0.71.0-nightly.20261121.geecccfcd5]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261121.geecccfcd5</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261121.geecccfcd5</guid>
+            <pubDate>Sat, 21 Nov 2026 01:19:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-nightly.20261120.gd4cb1713f]]></title>
+            <description><![CDATA[## What's Changed * fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136 * feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30135 * fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30138 * chore(release): bump version to 0.69.0-nightly.20261104.g89e9d25d6 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30140 * fix(cli): serialize AnsiOutput to text content in ACP tool call updates by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30141 * Changelog for v0.67.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30145 * Changelog for v0.68.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30146 * fix(core): fix Windows PowerShell substitution false positives and policy handling by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30110 * fix(cli): preserve leading and trailing whitespace in @file references by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30150 * fix(core): prevent thoughtSignature-only turns and preserve multimodal tool responses by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30153 * fix(cli): wait for piped stdin EOF and avoid destroying process.stdin by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30163 * fix(cli): preserve pending tool confirmation when escaping editor selection by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30147 * feat(cli): support standalone theme.json configuration for custom themes by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30119 * fix(cli): normalize error payloads in headless CLI formatting by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30117 * fix(core): require path-separator boundary in tildeifyPath by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30124 * fix(cli): validate model names and support direct arguments in /model command by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30137 * fix(cli): handle file watcher errors and permit FSEvents in macOS permissive sandbox by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30143 * fix(core): bound multi-part tool outputs and evict older multimodal inlineData by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30180 * fix(vscode): eliminate barrel import bundle bloat and redundant setContext calls by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30181 * fix(acp): handle mid-stream retries to prevent text concatenation by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30165 * fix(core,cli): prevent silent multi-minute loading hangs on network failures by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30182 * fix(core,cli): prevent terminal model-turn 400s on resume and main-thread JSONL freezes by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30186 * fix(core): prevent multi-hour quota retries and notify ACP client on retry attempts by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30187 * fix(core): close orphan /dev/ptmx master FD leaked on macOS PTY spawn by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30184 * fix(core,cli): allow overriding 60s API headers timeout across all auth modes (model.requestTimeoutMs / GEMINI_API_HEADERS_TIMEOUT_MS) by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30183 * fix(cli): use isSubpath for theme file home-directory check by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30160 * fix(cli): resolve folder trust before entering the macOS Seatbelt sandbox by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30164 * fix(cli,core): kill child processes, record cancelled tools, and preserve signal exit code on headless abort by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30204 * fix(cli): prevent recursive interactive gemini sessions in shell mode by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30185 * fix(core): reject MessageBus.request() immediately when publish fails by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30189 * fix(core): ensure read-many-files only inlines explicitly requested binary assets (#29045) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30211 * fix(core): recognize TortoiseGitPlink as PuTTY-family SSH client (#29917) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30214 * fix(core): prevent PDF inlineData and telemetry buffer memory retention by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30217 * Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222 * Changelog for v0.68.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30224 * chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30223 * test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30221 * fix(cli): preserve Unicode prompts and strip ANSI fragments in session previews (#29915) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30220 * fix(cli): preserve selected worktree across authentication restarts (#30078) by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30176 * fix(core): preserve interrupted placeholder after empty model responses to tool turns by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30228 * fix(cli): apply default in ${VAR:-default} when variable is set but empty by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30250 * fix(core): scale undici bodyTimeout when request timeout exceeds 300s default by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30258 * fix(core,cli): report accurate output token limits in models list by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30253 * fix(cli): restore workspace directories only after resumeChat succeeds by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30259 * fix(core,cli): scope foreground retry status to active main prompt and current model policy by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30266 * fix(cli): initialize auth capabilities and deduplicate options when listing models by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30271 * fix(cli): skip system MCP servers with insecure command permissions by @elberthc-byte in https://github.com/google-gemini/gemini-cli/pull/30283 * refactor(core): use re2js for linear-time policy argsPattern evaluation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30282 * chore(deps): update workspace dependencies and sandbox runtime packages by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30321 * fix(cli): disclose canonical link path and default consent prompt to no by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30289 * fix(cli): detect local git clone from CLI path instead of cwd by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30315 * fix(ide): use per-user discovery directory and atomic port file writes by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30340 * ci: pre-pull triage image and clear Docker login in dedup workflows by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30342 * fix(core): keep ASK_USER for shell commands with unresolved expansion by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30338 * fix(core): match commandPrefix and commandRegex rules against the top-level command argument by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30355 * chore(deps): adjust workspace dependency pins and update simple-git by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30356 * Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361 * chore(release): bump version to 0.71.0-nightly.20261118.g615d6bc8c by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30366 * Changelog for v0.69.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30365 * fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30334 * chore(gcp): push development worker to private artifact registry by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30319 * Changelog for v0.70.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30380 * fix(core): handle nested .gitignore negations under dir/** patterns by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30370 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.67.0-nightly.20261104.g89e9d25d6...v0.71.0-nightly.20261120.gd4cb1713f]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261120.gd4cb1713f</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-nightly.20261120.gd4cb1713f</guid>
+            <pubDate>Fri, 20 Nov 2026 01:12:42 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.70.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222 * Changelog for v0.68.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30224 * chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30223 * test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30221 * fix(cli): preserve Unicode prompts and strip ANSI fragments in session previews (#29915) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30220 * fix(cli): preserve selected worktree across authentication restarts (#30078) by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30176 * fix(core): preserve interrupted placeholder after empty model responses to tool turns by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30228 * fix(cli): apply default in ${VAR:-default} when variable is set but empty by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30250 * fix(core): scale undici bodyTimeout when request timeout exceeds 300s default by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30258 * fix(core,cli): report accurate output token limits in models list by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30253 * fix(cli): restore workspace directories only after resumeChat succeeds by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30259 * fix(core,cli): scope foreground retry status to active main prompt and current model policy by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30266 * fix(cli): initialize auth capabilities and deduplicate options when listing models by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30271 * fix(cli): skip system MCP servers with insecure command permissions by @elberthc-byte in https://github.com/google-gemini/gemini-cli/pull/30283 * refactor(core): use re2js for linear-time policy argsPattern evaluation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30282 * chore(deps): update workspace dependencies and sandbox runtime packages by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30321 * fix(cli): disclose canonical link path and default consent prompt to no by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30289 * fix(cli): detect local git clone from CLI path instead of cwd by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30315 * fix(ide): use per-user discovery directory and atomic port file writes by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30340 * ci: pre-pull triage image and clear Docker login in dedup workflows by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30342 * fix(core): keep ASK_USER for shell commands with unresolved expansion by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30338 * fix(core): match commandPrefix and commandRegex rules against the top-level command argument by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30355 * chore(deps): adjust workspace dependency pins and update simple-git by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30356 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.69.0...v0.70.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0</guid>
+            <pubDate>Thu, 19 Nov 2026 21:08:05 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.71.0-preview.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.70.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30361 * chore(release): bump version to 0.71.0-nightly.20261118.g615d6bc8c by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30366 * Changelog for v0.69.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30365 * fix(core,cli): parse PowerShell commands asynchronously to prevent UI spinner freeze by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30334 * chore(gcp): push development worker to private artifact registry by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30319 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.70.0-preview.0...v0.71.0-preview.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-preview.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.71.0-preview.0</guid>
+            <pubDate>Thu, 19 Nov 2026 20:48:23 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.69.0]]></title>
+            <description><![CDATA[## What's Changed * fix(core,cli): preserve literal $ characters during template placeholder replacement by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30136 * feat(cli): add /stats heatmap subcommand for daily token usage by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30135 * fix(core): prevent __GCLI_EXPAND_TARGET__ env collision in expandEnvVars by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30138 * chore(release): bump version to 0.69.0-nightly.20261104.g89e9d25d6 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30140 * fix(cli): serialize AnsiOutput to text content in ACP tool call updates by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30141 * Changelog for v0.67.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30145 * Changelog for v0.68.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30146 * fix(core): fix Windows PowerShell substitution false positives and policy handling by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30110 * fix(cli): preserve leading and trailing whitespace in @file references by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30150 * fix(core): prevent thoughtSignature-only turns and preserve multimodal tool responses by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30153 * fix(cli): wait for piped stdin EOF and avoid destroying process.stdin by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30163 * fix(cli): preserve pending tool confirmation when escaping editor selection by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30147 * feat(cli): support standalone theme.json configuration for custom themes by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30119 * fix(cli): normalize error payloads in headless CLI formatting by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30117 * fix(core): require path-separator boundary in tildeifyPath by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30124 * fix(cli): validate model names and support direct arguments in /model command by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30137 * fix(cli): handle file watcher errors and permit FSEvents in macOS permissive sandbox by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30143 * fix(core): bound multi-part tool outputs and evict older multimodal inlineData by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30180 * fix(vscode): eliminate barrel import bundle bloat and redundant setContext calls by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30181 * fix(acp): handle mid-stream retries to prevent text concatenation by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30165 * fix(core,cli): prevent silent multi-minute loading hangs on network failures by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30182 * fix(core,cli): prevent terminal model-turn 400s on resume and main-thread JSONL freezes by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30186 * fix(core): prevent multi-hour quota retries and notify ACP client on retry attempts by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30187 * fix(core): close orphan /dev/ptmx master FD leaked on macOS PTY spawn by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30184 * fix(core,cli): allow overriding 60s API headers timeout across all auth modes (model.requestTimeoutMs / GEMINI_API_HEADERS_TIMEOUT_MS) by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30183 * fix(cli): use isSubpath for theme file home-directory check by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30160 * fix(cli): resolve folder trust before entering the macOS Seatbelt sandbox by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30164 * fix(cli,core): kill child processes, record cancelled tools, and preserve signal exit code on headless abort by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30204 * fix(cli): prevent recursive interactive gemini sessions in shell mode by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30185 * fix(core): reject MessageBus.request() immediately when publish fails by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30189 * fix(core): ensure read-many-files only inlines explicitly requested binary assets (#29045) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30211 * fix(core): recognize TortoiseGitPlink as PuTTY-family SSH client (#29917) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30214 * fix(core): prevent PDF inlineData and telemetry buffer memory retention by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30217 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.68.0...v0.69.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.69.0</guid>
+            <pubDate>Thu, 19 Nov 2026 01:45:47 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Release v0.70.0-preview.0]]></title>
+            <description><![CDATA[## What's Changed * Changelog for v0.69.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30222 * Changelog for v0.68.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30224 * chore(release): bump version to 0.70.0-nightly.20261110.g1603e9bab by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30223 * test(cli): remove redundant lowercase restart test in AdminSettingsChangedDialog by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30221 * fix(cli): preserve Unicode prompts and strip ANSI fragments in session previews (#29915) by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30220 * fix(cli): preserve selected worktree across authentication restarts (#30078) by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30176 * fix(core): preserve interrupted placeholder after empty model responses to tool turns by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30228 * fix(cli): apply default in ${VAR:-default} when variable is set but empty by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30250 * fix(core): scale undici bodyTimeout when request timeout exceeds 300s default by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30258 * fix(core,cli): report accurate output token limits in models list by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30253 * fix(cli): restore workspace directories only after resumeChat succeeds by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30259 * fix(core,cli): scope foreground retry status to active main prompt and current model policy by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30266 * fix(cli): initialize auth capabilities and deduplicate options when listing models by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30271 * fix(cli): skip system MCP servers with insecure command permissions by @elberthc-byte in https://github.com/google-gemini/gemini-cli/pull/30283 * refactor(core): use re2js for linear-time policy argsPattern evaluation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30282 * chore(deps): update workspace dependencies and sandbox runtime packages by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30321 * fix(cli): disclose canonical link path and default consent prompt to no by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30289 * fix(cli): detect local git clone from CLI path instead of cwd by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30315 * fix(ide): use per-user discovery directory and atomic port file writes by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30340 * ci: pre-pull triage image and clear Docker login in dedup workflows by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30342 * fix(core): keep ASK_USER for shell commands with unresolved expansion by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30338 * fix(core): match commandPrefix and commandRegex rules against the top-level command argument by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30355 * chore(deps): adjust workspace dependency pins and update simple-git by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30356 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.69.0-preview.0...v0.70.0-preview.0]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0-preview.0</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.70.0-preview.0</guid>
+            <pubDate>Thu, 19 Nov 2026 00:09:03 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Release v0.68.0]]></title>
             <description><![CDATA[## What's Changed * Changelog for v0.67.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29990 * Changelog for v0.66.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29992 * docs(readme): clarify Gemini CLI scope, limitations, and tool landscape by @LyalinDotCom in https://github.com/google-gemini/gemini-cli/pull/29995 * fix(cli): bound inline history re-render after terminal width changes by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29904 * fix(ui): handle surrogate pairs when truncating in sanitizeForDisplay by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29993 * fix(core): make isWithinRoot case-insensitive on Windows by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/29999 * fix(core): recognize dotted Gemini 3 models in supportsMultimodalFunctionResponse by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29982 * feat(cli): add extension validation command and evaluation tests by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/29980 * fix(core): normalize leading slashes in file search query for @ autocomplete by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29987 * fix(vscode-ide-companion): register all extension disposables in context.subscriptions by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29994 * fix(core): list Auto in /model when dynamicModelConfiguration is enabled and preview access is disabled by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/29998 * fix(core,cli): fix instances of incorrect \n escape behavior by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/29989 * fix(core): use PowerShell CIM fallback for Windows IDE process lookup by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30006 * fix(cli): surface 429 rate limit cool-down and countdown in loading indicator by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30012 * fix(cli): anchor .git suffix removal to end of repo URL by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30013 * fix(ci,sdk): run SDK tests in PR CI and fix AgentLoopContext mock in session.test.ts by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30023 * fix(core): prevent $-pattern corruption in LLM prompt templates by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30035 * fix(cli): Fixes unexpected truncation and toggle behavior in Expandab… by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/29965 * refactor(cli): decouple ToolGroupMessage from internal type guards and payload structures by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30041 * fix(core): gate background log stream initialization on execution lifecycle transition by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30031 * fix(core): honor .git/info/exclude and core.excludesFile in shadow repo by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30034 * fix(core): flush pending SSE event buffer at stream EOF in CodeAssistServer by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30050 * fix(core): handle Windows libuv zero-device stat reporting in readSecureFileBuffer by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30044 * fix(cli): serialize concurrent extension installs with per-extension lock (#29036) by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30039 * fix(core): resolve symlinked paths canonically in GlobTool by @ugorla-dev in https://github.com/google-gemini/gemini-cli/pull/30042 * fix(cli): add missing active and focus keys to custom theme ui schema by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30032 * fix(core,cli): preserve selected model across transient fallback, cancel, and rewind by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/30059 * fix(core): prevent interrupted Whisper model downloads from being treated as installed by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30058 * fix(cli): handle stream failures during extension release downloads by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30100 * fix(core): preserve explicit gemini-2.5-flash model in dynamic model resolution by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/30057 * fix(hooks): support SubagentStop event mapping and merge hook definitions by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30111 * fix(cli): await history replay before responding to ACP session/load by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30112 * fix(sandbox): supply --userns=keep-id for rootless podman by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30118 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.67.0...v0.68.0]]></description>
@@ -416,368 +710,74 @@
             <pubDate>Sat, 19 Sep 2026 01:25:15 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.62.0-nightly.20260918.g9450ade79]]></title>
-            <description><![CDATA[## What's Changed * fix(core): retain oauth refresh token on refresh and make credential deletion idempotent by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/29339 * fix(ui): guard against negative layout dimensions in border rendering by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29347 * test(integration): deflake run_shell_command and file-system-interactive tests by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/29185 * fix(core): improve PTY file descriptor cleanup and execution lifecycle management by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29340 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.62.0-nightly.20260917.g6a466a7e2...v0.62.0-nightly.20260918.g9450ade79]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260918.g9450ade79</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260918.g9450ade79</guid>
-            <pubDate>Fri, 18 Sep 2026 01:23:37 GMT</pubDate>
+            <title><![CDATA[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs]]></title>
+            <description><![CDATA[This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.]]></description>
+            <link>https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/</guid>
+            <pubDate>Fri, 22 May 2020 01:28:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.62.0-nightly.20260917.g6a466a7e2]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.62.0-nightly.20260916.g6a466a7e2...v0.62.0-nightly.20260917.g6a466a7e2]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260917.g6a466a7e2</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260917.g6a466a7e2</guid>
-            <pubDate>Thu, 17 Sep 2026 01:25:44 GMT</pubDate>
+            <title><![CDATA[Self evolving AI in practice: Six emerging enterprise patterns]]></title>
+            <description><![CDATA[This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.]]></description>
+            <link>https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/</guid>
+            <pubDate>Tue, 10 Mar 2020 00:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.62.0-nightly.20260916.g6a466a7e2]]></title>
-            <description><![CDATA[## What's Changed * fix(core): ensure AgentLoopContext properties are preserved across object spread by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29335 * fix(a2a-server): add early return on unsupported store in tasks metadata endpoint by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29334 * Changelog for v0.61.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29344 * Changelog for v0.60.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29345 * fix(core,acp): format MCP tool call titles as structured signatures and segregate explanations by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29341 * chore(release): bump version to 0.62.0-nightly.20260915.gae28844fb by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29346 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260915.g9c1b0a610...v0.62.0-nightly.20260916.g6a466a7e2]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260916.g6a466a7e2</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260916.g6a466a7e2</guid>
-            <pubDate>Wed, 16 Sep 2026 01:28:53 GMT</pubDate>
+            <title><![CDATA[Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps]]></title>
+            <description><![CDATA[Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.]]></description>
+            <link>https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/</guid>
+            <pubDate>Fri, 24 Jan 2020 15:17:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.60.0]]></title>
-            <description><![CDATA[## What's Changed * fix(core): improve destination validation and connection routing in web fetch utilities by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29120 * fix(core): enforce RFC 9207 issuer identification in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29117 * chore(release): bump version to 0.60.0-nightly.20260901.g0bd1d4397 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29162 * Changelog for v0.58.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29161 * fix(cli): isolate temporary directory for macOS Seatbelt sandbox by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29171 * feat(extensions): harden path resolution and boundary validation in extension loader by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29169 * Changelog for v0.59.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29159 * fix(core): sanitize and remove hardcoded Google CrUX API key in chrome-devtools-mcp by @amelidev in https://github.com/google-gemini/gemini-cli/pull/29158 * fix(extensions): prompt for consent on environment changes and sanitize runtime-altering environment variables by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28863 * fix(core): enhance workspace path boundary checks and symlink resolution in command safety and file discovery by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29170 * fix(config): enforce strict permission and ownership checks on system-wide configuration paths by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29115 * fix(core): mitigate NTFS 8.3 short name (SFN) path by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29116 * fix(cli): isolate settings directory in sandbox containers by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29216 * fix(core): enforce envelope metadata provenance for untrusted tool outputs by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29215 ## New Contributors * @urielefrenvirtusa made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29116 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0...v0.60.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0</guid>
-            <pubDate>Tue, 15 Sep 2026 20:31:02 GMT</pubDate>
+            <title><![CDATA[Go agentic across robotics domains with Gemini Helium and Google Antigravity]]></title>
+            <description><![CDATA[We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.]]></description>
+            <link>https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/</guid>
+            <pubDate>Fri, 30 Oct 2020 10:53:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-preview.0]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.60.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29251 * chore(release): bump version to 0.61.0-nightly.20260908.gc647533d6 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29254 * Changelog for v0.59.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29253 * fix(core): preserve explicit versioned Flash model IDs by @SandyTao520 in https://github.com/google-gemini/gemini-cli/pull/29252 * fix(core): prevent indirect prompt injection via build file modifications and untrusted flags by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/29250 * fix(sandbox): harden filesystem boundaries and isolate runtime state by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29214 * fix(core): ensure AgentLoopContext properties are preserved across object spread by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29335 ## New Contributors * @villahernandez-coder made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29250 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-preview.0...v0.61.0-preview.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-preview.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-preview.0</guid>
-            <pubDate>Tue, 15 Sep 2026 20:22:07 GMT</pubDate>
+            <title><![CDATA[Run Gemma 4 faster on desktop with new LiteRT accelerators]]></title>
+            <description><![CDATA[LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.]]></description>
+            <link>https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</guid>
+            <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260915.g9c1b0a610]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260914.g9c1b0a610...v0.61.0-nightly.20260915.g9c1b0a610]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260915.g9c1b0a610</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260915.g9c1b0a610</guid>
-            <pubDate>Tue, 15 Sep 2026 01:28:16 GMT</pubDate>
+            <title><![CDATA[Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents]]></title>
+            <description><![CDATA[Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.]]></description>
+            <link>https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/</guid>
+            <pubDate>Sat, 09 May 2020 22:56:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260914.g9c1b0a610]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260913.g9c1b0a610...v0.61.0-nightly.20260914.g9c1b0a610]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260914.g9c1b0a610</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260914.g9c1b0a610</guid>
-            <pubDate>Mon, 14 Sep 2026 01:45:58 GMT</pubDate>
+            <title><![CDATA[Evaluating sandbox agents with Harbor on Gemini platform]]></title>
+            <description><![CDATA[When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.]]></description>
+            <link>https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
+            <pubDate>Mon, 04 May 2020 05:41:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260913.g9c1b0a610]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260912.g9c1b0a610...v0.61.0-nightly.20260913.g9c1b0a610]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260913.g9c1b0a610</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260913.g9c1b0a610</guid>
-            <pubDate>Sun, 13 Sep 2026 01:29:27 GMT</pubDate>
+            <title><![CDATA[Google AI Studio: Publish more, see your data, track usage]]></title>
+            <description><![CDATA[Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.]]></description>
+            <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
+            <pubDate>Mon, 29 Jun 2020 02:36:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260912.g9c1b0a610]]></title>
-            <description><![CDATA[## What's Changed * fix(core): prevent indirect prompt injection via build file modifications and untrusted flags by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/29250 * fix(sandbox): harden filesystem boundaries and isolate runtime state by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29214 ## New Contributors * @villahernandez-coder made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29250 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260911.ged2ac40df...v0.61.0-nightly.20260912.g9c1b0a610]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260912.g9c1b0a610</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260912.g9c1b0a610</guid>
-            <pubDate>Sat, 12 Sep 2026 01:25:00 GMT</pubDate>
+            <title><![CDATA[Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog]]></title>
+            <description><![CDATA[Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.]]></description>
+            <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
+            <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260911.ged2ac40df]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260910.ged2ac40df...v0.61.0-nightly.20260911.ged2ac40df]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260911.ged2ac40df</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260911.ged2ac40df</guid>
-            <pubDate>Fri, 11 Sep 2026 01:25:36 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260910.ged2ac40df]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.61.0-nightly.20260909.ged2ac40df...v0.61.0-nightly.20260910.ged2ac40df]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260910.ged2ac40df</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260910.ged2ac40df</guid>
-            <pubDate>Thu, 10 Sep 2026 01:26:45 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.61.0-nightly.20260909.ged2ac40df]]></title>
-            <description><![CDATA[## What's Changed * fix(core): mitigate NTFS 8.3 short name (SFN) path by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29116 * fix(cli): isolate settings directory in sandbox containers by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29216 * fix(core): enforce envelope metadata provenance for untrusted tool outputs by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29215 * Changelog for v0.60.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29251 * chore(release): bump version to 0.61.0-nightly.20260908.gc647533d6 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29254 * Changelog for v0.59.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29253 * fix(core): preserve explicit versioned Flash model IDs by @SandyTao520 in https://github.com/google-gemini/gemini-cli/pull/29252 ## New Contributors * @urielefrenvirtusa made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29116 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-nightly.20260908.g85aca163f...v0.61.0-nightly.20260909.ged2ac40df]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260909.ged2ac40df</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.61.0-nightly.20260909.ged2ac40df</guid>
-            <pubDate>Wed, 09 Sep 2026 01:26:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.58.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29082 * chore(release): bump version to 0.59.0-nightly.20260825.g812f7a2bc by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29083 * fix(core): prevent SSRF in MCP OAuth metadata discovery and authentication by @josebalius in https://github.com/google-gemini/gemini-cli/pull/29081 * fix(core): enforce fail-closed workspace trust and filter mcpServers in restricted mode by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29099 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.58.0...v0.59.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0</guid>
-            <pubDate>Tue, 08 Sep 2026 21:13:43 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-preview.0]]></title>
-            <description><![CDATA[## What's Changed * fix(core): improve destination validation and connection routing in web fetch utilities by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29120 * fix(core): enforce RFC 9207 issuer identification in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29117 * chore(release): bump version to 0.60.0-nightly.20260901.g0bd1d4397 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29162 * Changelog for v0.58.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29161 * fix(cli): isolate temporary directory for macOS Seatbelt sandbox by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29171 * feat(extensions): harden path resolution and boundary validation in extension loader by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29169 * Changelog for v0.59.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29159 * fix(core): sanitize and remove hardcoded Google CrUX API key in chrome-devtools-mcp by @amelidev in https://github.com/google-gemini/gemini-cli/pull/29158 * fix(extensions): prompt for consent on environment changes and sanitize runtime-altering environment variables by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28863 * fix(core): enhance workspace path boundary checks and symlink resolution in command safety and file discovery by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29170 * fix(config): enforce strict permission and ownership checks on system-wide configuration paths by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29115 * fix(core): mitigate NTFS 8.3 short name (SFN) path by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29116 * fix(cli): isolate settings directory in sandbox containers by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29216 * fix(core): enforce envelope metadata provenance for untrusted tool outputs by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29215 ## New Contributors * @diegogodinezr made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29120 * @jesussamuel-byte made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29170 * @urielefrenvirtusa made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29116 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-preview.0...v0.60.0-preview.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-preview.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-preview.0</guid>
-            <pubDate>Tue, 08 Sep 2026 21:04:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-nightly.20260908.g85aca163f]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-nightly.20260907.g85aca163f...v0.60.0-nightly.20260908.g85aca163f]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260908.g85aca163f</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260908.g85aca163f</guid>
-            <pubDate>Tue, 08 Sep 2026 01:26:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-nightly.20260907.g85aca163f]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-nightly.20260906.g85aca163f...v0.60.0-nightly.20260907.g85aca163f]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260907.g85aca163f</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260907.g85aca163f</guid>
-            <pubDate>Mon, 07 Sep 2026 01:27:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-nightly.20260906.g85aca163f]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-nightly.20260905.g85aca163f...v0.60.0-nightly.20260906.g85aca163f]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260906.g85aca163f</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260906.g85aca163f</guid>
-            <pubDate>Sun, 06 Sep 2026 01:28:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-nightly.20260905.g85aca163f]]></title>
-            <description><![CDATA[## What's Changed * fix(extensions): prompt for consent on environment changes and sanitize runtime-altering environment variables by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28863 * fix(core): enhance workspace path boundary checks and symlink resolution in command safety and file discovery by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29170 * fix(config): enforce strict permission and ownership checks on system-wide configuration paths by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29115 ## New Contributors * @jesussamuel-byte made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29170 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.60.0-nightly.20260904.g87a9c71d5...v0.60.0-nightly.20260905.g85aca163f]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260905.g85aca163f</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260905.g85aca163f</guid>
-            <pubDate>Sat, 05 Sep 2026 01:26:55 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.60.0-nightly.20260904.g87a9c71d5]]></title>
-            <description><![CDATA[## What's Changed * fix(core): enforce RFC 9207 issuer identification in MCP OAuth flow by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29117 * chore(release): bump version to 0.60.0-nightly.20260901.g0bd1d4397 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29162 * Changelog for v0.58.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29161 * fix(cli): isolate temporary directory for macOS Seatbelt sandbox by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29171 * feat(extensions): harden path resolution and boundary validation in extension loader by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29169 * Changelog for v0.59.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29159 * fix(core): sanitize and remove hardcoded Google CrUX API key in chrome-devtools-mcp by @amelidev in https://github.com/google-gemini/gemini-cli/pull/29158 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260902.g4963a4456...v0.60.0-nightly.20260904.g87a9c71d5]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260904.g87a9c71d5</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.60.0-nightly.20260904.g87a9c71d5</guid>
-            <pubDate>Fri, 04 Sep 2026 01:40:22 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260902.g4963a4456]]></title>
-            <description><![CDATA[## What's Changed * fix(core): improve destination validation and connection routing in web fetch utilities by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/29120 ## New Contributors * @diegogodinezr made their first contribution in https://github.com/google-gemini/gemini-cli/pull/29120 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260901.g0bd1d4397...v0.59.0-nightly.20260902.g4963a4456]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260902.g4963a4456</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260902.g4963a4456</guid>
-            <pubDate>Wed, 02 Sep 2026 01:29:10 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.58.0]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.57.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/28918 * fix(core): ensure consistent symlink evaluation in ignore path handling by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28915 * refactor(core): remove eslint-disable and type-asserts from shellExecutionService by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28862 * fix(sandbox): isolate Docker and container runtime sockets and binaries in macOS Seatbelt by @josebalius in https://github.com/google-gemini/gemini-cli/pull/28935 * fix(a2a-server): clear stale cancellation error on new message turns by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28940 * fix(core): declare top-level safety checkers in write policy configuration by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28961 * (FIX) history rollback and retry nudge optimizations by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28934 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.57.0...v0.58.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.58.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.58.0</guid>
-            <pubDate>Tue, 01 Sep 2026 20:51:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-preview.0]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.58.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29082 * chore(release): bump version to 0.59.0-nightly.20260825.g812f7a2bc by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29083 * fix(core): prevent SSRF in MCP OAuth metadata discovery and authentication by @josebalius in https://github.com/google-gemini/gemini-cli/pull/29081 * fix(core): enforce fail-closed workspace trust and filter mcpServers in restricted mode by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29099 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.58.0-preview.0...v0.59.0-preview.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-preview.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-preview.0</guid>
-            <pubDate>Tue, 01 Sep 2026 20:19:07 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260901.g0bd1d4397]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260831.g0bd1d4397...v0.59.0-nightly.20260901.g0bd1d4397]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260901.g0bd1d4397</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260901.g0bd1d4397</guid>
-            <pubDate>Tue, 01 Sep 2026 01:33:41 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260831.g0bd1d4397]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260830.g0bd1d4397...v0.59.0-nightly.20260831.g0bd1d4397]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260831.g0bd1d4397</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260831.g0bd1d4397</guid>
-            <pubDate>Mon, 31 Aug 2026 01:30:31 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260830.g0bd1d4397]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260829.g0bd1d4397...v0.59.0-nightly.20260830.g0bd1d4397]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260830.g0bd1d4397</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260830.g0bd1d4397</guid>
-            <pubDate>Sun, 30 Aug 2026 01:27:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260829.g0bd1d4397]]></title>
-            <description><![CDATA[## What's Changed * fix(core): enforce fail-closed workspace trust and filter mcpServers in restricted mode by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/29099 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260828.g3c311beac...v0.59.0-nightly.20260829.g0bd1d4397]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260829.g0bd1d4397</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260829.g0bd1d4397</guid>
-            <pubDate>Sat, 29 Aug 2026 01:56:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260828.g3c311beac]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260827.g3c311beac...v0.59.0-nightly.20260828.g3c311beac]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260828.g3c311beac</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260828.g3c311beac</guid>
-            <pubDate>Fri, 28 Aug 2026 03:53:11 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260827.g3c311beac]]></title>
-            <description><![CDATA[## What's Changed * fix(core): prevent SSRF in MCP OAuth metadata discovery and authentication by @josebalius in https://github.com/google-gemini/gemini-cli/pull/29081 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.59.0-nightly.20260826.g64b5b79a6...v0.59.0-nightly.20260827.g3c311beac]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260827.g3c311beac</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260827.g3c311beac</guid>
-            <pubDate>Thu, 27 Aug 2026 02:31:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.59.0-nightly.20260826.g64b5b79a6]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.58.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29082 * chore(release): bump version to 0.59.0-nightly.20260825.g812f7a2bc by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29083 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260825.g812f7a2bc...v0.59.0-nightly.20260826.g64b5b79a6]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260826.g64b5b79a6</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.59.0-nightly.20260826.g64b5b79a6</guid>
-            <pubDate>Wed, 26 Aug 2026 01:07:54 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.57.0]]></title>
-            <description><![CDATA[## What's Changed * fix(core): dynamically resolve Cloud Workstations proxy redirect URI for OAuth flows by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28688 * fix(core): resolve swallowed directory mismatch in IDE connections by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28729 * Feat/eval validate by @ved015 in https://github.com/google-gemini/gemini-cli/pull/28344 * feat(evals): add tool call formatter and integrate failure summaries by @ved015 in https://github.com/google-gemini/gemini-cli/pull/28305 * Changelog for v0.55.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/28779 * test(e2e): stabilize file-system-interactive test on slow runners by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28793 * fix(core): implement context-aware silent retries and availability TTL for capacity errors (#28761) by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28790 * fix(core): rollback entire multi-turn request on cancellation or abort by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28801 * fix(core): normalize git environment and resolve workspace state mismatch by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28792 * [SSR Agent] Issue Fix (19826): Migrate process.env to vi.stubEnv in a2a-server tests by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28811 * [SSR Agent] Issue Fix (21911): Add composite flag to packages/cli tsconfig by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28813 * [SSR Agent] Issue Fix (26120): Clarify privacy notice wording and selection options by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28820 * [SSR Agent] Issue Fix (21919): Fix TypeScript strict-null errors in integration tests by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28814 * [SSR Agent] Issue Fix (21477): Prevent indefinite TUI hang by adding execution timeouts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28812 * [SSR Agent] Issue Fix (19239): Update /clear command docs to include context reset by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28847 * [SSR Agent] Issue Fix (24587): Fix misleading admin error for personal accounts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28819 * [SSR Agent] Issue Fix (19463): Format cli_help subagent output as markdown by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28864 * [SSR Agent] Issue Fix (28050): Add Vertex AI locations documentation link by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28865 * [SSR Agent] Issue Fix (22093): Prevent subagents from running when agents mode is disabled by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28867 * [SSR Agent] Issue Fix (23954): Add trailing space to autocomplete suggestions by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28868 * [SSR Agent] Issue Fix (24935): Force terminal buffer rerender after exiting external editors by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28880 * [SSR Agent] Issue Fix (28518): Fix sub-agent handoff token regression on startup by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28882 * fix(core): preserve empty text turns with tools or media by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28892 * fix(patch): cherry-pick 812f7a2 to release/v0.57.0-preview.0-pr-28934 to patch version v0.57.0-preview.0 and create version 0.57.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29024 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0...v0.57.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0</guid>
-            <pubDate>Tue, 25 Aug 2026 18:37:14 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.58.0-preview.0]]></title>
-            <description><![CDATA[## What's Changed * Changelog for v0.57.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/28918 * fix(core): ensure consistent symlink evaluation in ignore path handling by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28915 * refactor(core): remove eslint-disable and type-asserts from shellExecutionService by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28862 * fix(sandbox): isolate Docker and container runtime sockets and binaries in macOS Seatbelt by @josebalius in https://github.com/google-gemini/gemini-cli/pull/28935 * fix(a2a-server): clear stale cancellation error on new message turns by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28940 * fix(core): declare top-level safety checkers in write policy configuration by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28961 * (FIX) history rollback and retry nudge optimizations by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28934 ## New Contributors * @josebalius made their first contribution in https://github.com/google-gemini/gemini-cli/pull/28935 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.57.0-preview.1...v0.58.0-preview.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.58.0-preview.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.58.0-preview.0</guid>
-            <pubDate>Tue, 25 Aug 2026 18:22:01 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260825.g812f7a2bc]]></title>
-            <description><![CDATA[## What's Changed * fix(a2a-server): clear stale cancellation error on new message turns by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28940 * fix(core): declare top-level safety checkers in write policy configuration by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28961 * (FIX) history rollback and retry nudge optimizations by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28934 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260824.g5411f113c...v0.56.0-nightly.20260825.g812f7a2bc]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260825.g812f7a2bc</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260825.g812f7a2bc</guid>
-            <pubDate>Tue, 25 Aug 2026 01:08:28 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.57.0-preview.1]]></title>
-            <description><![CDATA[## What's Changed * fix(patch): cherry-pick 812f7a2 to release/v0.57.0-preview.0-pr-28934 to patch version v0.57.0-preview.0 and create version 0.57.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29024 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.57.0-preview.0...v0.57.0-preview.1]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0-preview.1</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0-preview.1</guid>
-            <pubDate>Mon, 24 Aug 2026 23:24:04 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260824.g5411f113c]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260823.g5411f113c...v0.56.0-nightly.20260824.g5411f113c]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260824.g5411f113c</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260824.g5411f113c</guid>
-            <pubDate>Mon, 24 Aug 2026 00:59:21 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260823.g5411f113c]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260822.g5411f113c...v0.56.0-nightly.20260823.g5411f113c]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260823.g5411f113c</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260823.g5411f113c</guid>
-            <pubDate>Sun, 23 Aug 2026 01:15:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260822.g5411f113c]]></title>
-            <description><![CDATA[## What's Changed * fix(sandbox): isolate Docker and container runtime sockets and binaries in macOS Seatbelt by @josebalius in https://github.com/google-gemini/gemini-cli/pull/28935 ## New Contributors * @josebalius made their first contribution in https://github.com/google-gemini/gemini-cli/pull/28935 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260821.g30573d2e4...v0.56.0-nightly.20260822.g5411f113c]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260822.g5411f113c</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260822.g5411f113c</guid>
-            <pubDate>Sat, 22 Aug 2026 01:10:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260821.g30573d2e4]]></title>
-            <description><![CDATA[## What's Changed * fix(core): ensure consistent symlink evaluation in ignore path handling by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28915 * refactor(core): remove eslint-disable and type-asserts from shellExecutionService by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28862 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260820.ge90c63fa1...v0.56.0-nightly.20260821.g30573d2e4]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260821.g30573d2e4</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260821.g30573d2e4</guid>
-            <pubDate>Fri, 21 Aug 2026 01:08:09 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260820.ge90c63fa1]]></title>
-            <description><![CDATA[## What's Changed * fix(core): preserve empty text turns with tools or media by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28892 * Changelog for v0.57.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/28918 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260819.g571851b10...v0.56.0-nightly.20260820.ge90c63fa1]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260820.ge90c63fa1</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260820.ge90c63fa1</guid>
-            <pubDate>Thu, 20 Aug 2026 01:27:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.55.1...v0.56.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0</guid>
-            <pubDate>Wed, 19 Aug 2026 19:29:38 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.57.0-preview.0]]></title>
-            <description><![CDATA[## What's Changed * fix(core): dynamically resolve Cloud Workstations proxy redirect URI for OAuth flows by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28688 * fix(core): resolve swallowed directory mismatch in IDE connections by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28729 * Feat/eval validate by @ved015 in https://github.com/google-gemini/gemini-cli/pull/28344 * feat(evals): add tool call formatter and integrate failure summaries by @ved015 in https://github.com/google-gemini/gemini-cli/pull/28305 * Changelog for v0.55.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/28779 * test(e2e): stabilize file-system-interactive test on slow runners by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28793 * fix(core): implement context-aware silent retries and availability TTL for capacity errors (#28761) by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28790 * fix(core): rollback entire multi-turn request on cancellation or abort by @amelidev in https://github.com/google-gemini/gemini-cli/pull/28801 * fix(core): normalize git environment and resolve workspace state mismatch by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/28792 * [SSR Agent] Issue Fix (19826): Migrate process.env to vi.stubEnv in a2a-server tests by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28811 * [SSR Agent] Issue Fix (21911): Add composite flag to packages/cli tsconfig by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28813 * [SSR Agent] Issue Fix (26120): Clarify privacy notice wording and selection options by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28820 * [SSR Agent] Issue Fix (21919): Fix TypeScript strict-null errors in integration tests by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28814 * [SSR Agent] Issue Fix (21477): Prevent indefinite TUI hang by adding execution timeouts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28812 * [SSR Agent] Issue Fix (19239): Update /clear command docs to include context reset by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28847 * [SSR Agent] Issue Fix (24587): Fix misleading admin error for personal accounts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28819 * [SSR Agent] Issue Fix (19463): Format cli_help subagent output as markdown by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28864 * [SSR Agent] Issue Fix (28050): Add Vertex AI locations documentation link by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28865 * [SSR Agent] Issue Fix (22093): Prevent subagents from running when agents mode is disabled by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28867 * [SSR Agent] Issue Fix (23954): Add trailing space to autocomplete suggestions by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28868 * [SSR Agent] Issue Fix (24935): Force terminal buffer rerender after exiting external editors by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28880 * [SSR Agent] Issue Fix (28518): Fix sub-agent handoff token regression on startup by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28882 * fix(core): preserve empty text turns with tools or media by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/28892 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-preview.1...v0.57.0-preview.0]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0-preview.0</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.57.0-preview.0</guid>
-            <pubDate>Wed, 19 Aug 2026 19:18:35 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260819.g571851b10]]></title>
-            <description><![CDATA[## What's Changed * [SSR Agent] Issue Fix (28050): Add Vertex AI locations documentation link by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28865 * [SSR Agent] Issue Fix (22093): Prevent subagents from running when agents mode is disabled by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28867 * [SSR Agent] Issue Fix (23954): Add trailing space to autocomplete suggestions by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28868 * [SSR Agent] Issue Fix (24935): Force terminal buffer rerender after exiting external editors by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28880 * [SSR Agent] Issue Fix (28518): Fix sub-agent handoff token regression on startup by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28882 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260818.g194edea47...v0.56.0-nightly.20260819.g571851b10]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260819.g571851b10</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260819.g571851b10</guid>
-            <pubDate>Wed, 19 Aug 2026 01:07:23 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.56.0-nightly.20260818.g194edea47]]></title>
-            <description><![CDATA[## What's Changed * [SSR Agent] Issue Fix (26120): Clarify privacy notice wording and selection options by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28820 * [SSR Agent] Issue Fix (21919): Fix TypeScript strict-null errors in integration tests by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28814 * [SSR Agent] Issue Fix (21477): Prevent indefinite TUI hang by adding execution timeouts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28812 * [SSR Agent] Issue Fix (19239): Update /clear command docs to include context reset by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28847 * [SSR Agent] Issue Fix (24587): Fix misleading admin error for personal accounts by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28819 * [SSR Agent] Issue Fix (19463): Format cli_help subagent output as markdown by @joneba-google in https://github.com/google-gemini/gemini-cli/pull/28864 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.56.0-nightly.20260817.g9a15c45fb...v0.56.0-nightly.20260818.g194edea47]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260818.g194edea47</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.56.0-nightly.20260818.g194edea47</guid>
-            <pubDate>Tue, 18 Aug 2026 01:00:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Catch Go bugs that fuzzing misses with Gemini and a constraint solver]]></title>
-            <description><![CDATA[How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity blind spot in go test -fuzz.]]></description>
-            <link>https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/</guid>
-            <pubDate>Fri, 15 May 2020 15:20:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Agent Anomaly Detection scores on benchmarks we didn't write]]></title>
-            <description><![CDATA[Agent Anomaly Detection (AAD) provides asynchronous, low-latency monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag goal hijacks and tool misuse. Tested across five public security benchmarks, AAD successfully caught 87% of harmful instructions carried out by agents without adding runtime latency. Developers can integrate AAD alongside semantic governance and strict tool limits as part of a defense-in-depth strategy to secure agentic applications.]]></description>
-            <link>https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/</guid>
-            <pubDate>Wed, 08 Jan 2020 09:32:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[A2UI 1.0: Build delightful, fast, reliable, agentic experiences]]></title>
-            <description><![CDATA[A2UI 1.0 is an open protocol for generative UI that enables AI agents to render interactive, native screens across web, mobile, and desktop applications. Developers can leverage open-source renderer SDKs—including React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose—alongside agent SDKs for Python, TypeScript, and Dart. The release introduces bidirectional function calls, swappable inference formats, and secure data binding to help teams seamlessly integrate generative UI into their product stacks.]]></description>
-            <link>https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/</guid>
-            <pubDate>Fri, 07 Feb 2020 03:17:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery]]></title>
-            <description><![CDATA[Google AI Edge Gallery now supports on-device, offline Automatic Speech Recognition (ASR) and Text-to-Speech (TTS) capabilities for building developer-friendly voice applications. Developers can leverage ML Kit for optimized Android performance, or use MediaPipe Tasks and LiteRT for cross-platform open-weight model integration. This local pipeline seamlessly pairs lightweight speech models with on-device small language models like Gemini Nano and Gemma 4 to enable real-time streaming transcription and low-latency synthesis.]]></description>
-            <link>https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/</guid>
-            <pubDate>Wed, 09 Dec 2020 19:02:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[From prompt to app: Build with Google Maps in AI Studio]]></title>
-            <description><![CDATA[Developers can now build applications powered by Google Maps Platform directly within Google AI Studio by prompting Gemini with real-world geospatial concepts. The integration eliminates traditional configuration hurdles by providing one-click demo keys that generate instantly without requiring Cloud Console redirects or credit cards. This setup grants developers immediate access to core APIs—including Maps, Places, and Routes—supported by daily sandbox quotas for seamless prototyping.]]></description>
-            <link>https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/from-prompt-to-app-build-with-google-maps-in-ai-studio/</guid>
-            <pubDate>Sun, 09 Aug 2020 09:03:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What is Pathways? Single-controller training for large models]]></title>
-            <description><![CDATA[Pathways is a single-controller distributed training system designed to coordinate large-scale model training across multiple accelerator groups by representing computations as a global dataflow graph. Unlike traditional SPMD models like DDP and FSDP that rely on synchronous collectives, Pathways uses asynchronous dispatch and a central scheduler to maximize hardware utilization and prevent deadlocks in complex workloads. By decoupling model definition from physical hardware via virtual devices, developers can efficiently scale complex training architectures and seamlessly handle dynamic workloads like reinforcement learning post-training.]]></description>
-            <link>https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/what-is-pathways-single-controller-training-for-large-models/</guid>
-            <pubDate>Fri, 30 Oct 2020 19:51:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Announcing Long-Context Training on TPUs with MaxText Context Parallelism]]></title>
-            <description><![CDATA[Google Cloud's MaxText framework now supports long-context training up to 14 million tokens on Cloud TPUs by implementing four context-parallel strategies: All-gather, A2A, P2P, and USP. Powered by the Tokamax Splash Attention kernel, these strategies effectively manage attention compute and memory bottlenecks without materializing full key-value sequences in high-bandwidth memory. Developers can adopt these capabilities in MaxText v0.2.4 to achieve high Model FLOPs Utilization (MFU) across large-scale model training workflows.]]></description>
-            <link>https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/</guid>
-            <pubDate>Mon, 22 Jun 2020 14:07:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Agent Distraction]]></title>
-            <description><![CDATA[Analysis of over 913,000 coding agent sessions reveals that 13% expose agents to inline TODO(b/...) comments. In 6% of encounters, agents act on these comments, with 83% being entirely unprompted by the developer. These detours result in significant overhead—adding 70% more steps, 77% more tokens, and 105% more wait time per session—split between chasing closed tickets (41%) and unauthorized scope creep on open bugs (57%). Higher-capability models show higher distraction rates, highlighting the need for automated cleanup and linters to maintain agent-friendly codebases]]></description>
-            <link>https://developers.googleblog.com/agent-distraction/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/agent-distraction/</guid>
-            <pubDate>Sun, 14 Jun 2020 04:48:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cost per task: Using cheap classifiers to route across Gemini models and thinking levels]]></title>
-            <description><![CDATA[Per-token API prices keep falling, yet engineering bills for autonomous coding agents keep climbing....]]></description>
-            <link>https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/</guid>
-            <pubDate>Fri, 27 Mar 2020 08:01:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Build Generative UI Apps with A2UI & CopilotKit Agents]]></title>
-            <description><![CDATA[See Google A2Ui in action! Learn how to natively render agentic UIs across Langchain, AWS Strands, Microsoft agents, and Google ADK using CopilotKit SDKs for A2UI.]]></description>
-            <link>https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/build-generative-ui-apps-with-a2ui-copilotkit-agents/</guid>
-            <pubDate>Thu, 13 Feb 2020 21:56:00 GMT</pubDate>
+            <title><![CDATA[Tuning evaluation metrics to your agent's domain]]></title>
+            <description><![CDATA[Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]></description>
+            <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
+            <pubDate>Fri, 02 Oct 2020 12:46:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

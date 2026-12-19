@@ -4,11 +4,18 @@
         <description><![CDATA[RSS feed for Ollama Blog]]></description>
         <link>https://ollama.com/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:43:10 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:02:24 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/ollama-blog.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 23 Oct 2026 22:00:00 GMT</pubDate>
+        <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Making open models work for long-horizon agentic workloads]]></title>
+            <description><![CDATA[Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.]]></description>
+            <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
+            <guid isPermaLink="false">https://ollama.com/blog/open-models-long-horizon-agents</guid>
+            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Speech models in Ollama]]></title>
             <description><![CDATA[Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.]]></description>

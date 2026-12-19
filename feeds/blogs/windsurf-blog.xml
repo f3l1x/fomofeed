@@ -4,101 +4,101 @@
         <description><![CDATA[RSS feed for Windsurf Blog]]></description>
         <link>https://windsurf.com/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:44:11 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:03:25 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/windsurf-blog.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
+        <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[Introducing Devin Apps]]></title>
-            <description><![CDATA[Devin Apps are live, private web applications hosted directly on Devin's cloud computer. Here is how to create, share, and update one.]]></description>
-            <link>https://windsurf.com/blog/devin-apps</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-apps</guid>
-            <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Neon vs Opus: we measured what benchmarks can’t tell you]]></title>
+            <description><![CDATA[Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.]]></description>
+            <link>https://windsurf.com/blog/neon-vs-opus</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/neon-vs-opus</guid>
+            <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin's new Teams plan]]></title>
-            <description><![CDATA[The Devin Teams plan now includes Devin Desktop for every user, free sessions powered by SWE-2, SSO, cost controls, and a standard BAA for Teams customers.]]></description>
-            <link>https://windsurf.com/blog/devin-teams-plan</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-teams-plan</guid>
-            <pubDate>Wed, 11 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Outcomes and Budgets]]></title>
+            <description><![CDATA[Today, we’re introducing Outcomes and Budgets for Devin Bots. You can now give a Bot an Outcome to own like “get our median CI time under five minutes” and a budget to work with.]]></description>
+            <link>https://windsurf.com/blog/outcomes-and-budgets</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/outcomes-and-budgets</guid>
+            <pubDate>Sun, 13 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Gemini 4 Hydrogen is now available in Devin]]></title>
-            <description><![CDATA[Gemini 4 Hydrogen is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 38.2%, within a point of GPT-6.1 Sol, at about 40% less per task than Gemini 4 Carbon.]]></description>
-            <link>https://windsurf.com/blog/gemini-4-hydrogen</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-hydrogen</guid>
-            <pubDate>Tue, 10 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[GPT-6.3 Astra is now available in Devin]]></title>
+            <description><![CDATA[GPT-6.3 Astra is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 44.1%, level with GPT-6.2 Astra at about three-quarters of the cost.]]></description>
+            <link>https://windsurf.com/blog/gpt-6-3-astra</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/gpt-6-3-astra</guid>
+            <pubDate>Thu, 10 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Claude Mythos 5.2 is now available in Devin Security]]></title>
-            <description><![CDATA[Claude Mythos 5.2 is now available in Devin Security for customers with frontier cyber model access through Devin.]]></description>
-            <link>https://windsurf.com/blog/claude-mythos-5-2-security</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/claude-mythos-5-2-security</guid>
-            <pubDate>Tue, 10 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin]]></title>
+            <description><![CDATA[Engineers from the OpenMBEE community built OpenSysML, the first open runtime for SysML v2, in 10 weeks with Devin, which authored 80.8% of the project's 17,228 commits.]]></description>
+            <link>https://windsurf.com/blog/opensysml</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/opensysml</guid>
+            <pubDate>Mon, 07 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Gemini 4 Carbon is now available in Devin]]></title>
-            <description><![CDATA[Gemini 4 Carbon is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 40.0%, up from Gemini 4 Argon's 26.3%, at a lower cost per task.]]></description>
-            <link>https://windsurf.com/blog/gemini-4-carbon</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-carbon</guid>
-            <pubDate>Mon, 09 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Introducing Devin Red Teaming: Attack Yourself First]]></title>
+            <description><![CDATA[Devin Red Teaming is generally available: autonomous agents test your live systems like an attacker would, prove every finding, and open pull requests with the fixes.]]></description>
+            <link>https://windsurf.com/blog/red-teaming</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/red-teaming</guid>
+            <pubDate>Sun, 06 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Claude Fable 5.2 is now available in Devin]]></title>
-            <description><![CDATA[Claude Fable 5.2 is now live in Devin. It takes the top spot on FrontierCode 2.0 with a score of 49.1%, up from Fable 5.1's 32.4%.]]></description>
-            <link>https://windsurf.com/blog/claude-fable-5-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/claude-fable-5-2</guid>
-            <pubDate>Sun, 08 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[How Cognition is preparing for the cryptographic future]]></title>
+            <description><![CDATA[What this week's cryptography news means, what Cognition is doing to move to post-quantum cryptography, and what we recommend for enterprises and individuals.]]></description>
+            <link>https://windsurf.com/blog/preparing-for-the-cryptographic-future</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/preparing-for-the-cryptographic-future</guid>
+            <pubDate>Wed, 02 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin Review 2.0]]></title>
-            <description><![CDATA[Since August, we’ve cut the cost of reviewing a PR by 82%. Devin Review is now cheap and effective enough to run on every PR.]]></description>
-            <link>https://windsurf.com/blog/devin-review-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-review-2</guid>
-            <pubDate>Wed, 04 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Devin Gets a GPU]]></title>
+            <description><![CDATA[Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud.]]></description>
+            <link>https://windsurf.com/blog/devin-gets-a-gpu</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-gets-a-gpu</guid>
+            <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Hierarchical budgets: manage AI spend the way your company is organized]]></title>
-            <description><![CDATA[Hierarchical budgets let enterprise admins allocate ACU budgets to department leaders, who can distribute and approve usage limits for their own sub-teams, projects, and users.]]></description>
-            <link>https://windsurf.com/blog/hierarchical-budgets</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/hierarchical-budgets</guid>
-            <pubDate>Sun, 01 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Introducing Devin in AWS Transform: From modernized code to production on AWS]]></title>
+            <description><![CDATA[Devin is now in AWS Transform. Start a Devin session from the job chat, and review its pull requests, test results and screenshots in the same job.]]></description>
+            <link>https://windsurf.com/blog/devin-in-aws-transform</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-in-aws-transform</guid>
+            <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin Security 2.0: Built for the new threat landscape]]></title>
-            <description><![CDATA[Frontier-model scanning, prioritization grounded in your environment, and autonomous remediation that turns security findings into pull requests.]]></description>
-            <link>https://windsurf.com/blog/devin-security-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-security-2</guid>
-            <pubDate>Sun, 25 Oct 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Devin for Databricks Migrations: Less time migrating, more time building]]></title>
+            <description><![CDATA[We're partnering with Databricks to help enterprises move off legacy data platforms faster, so engineering teams can spend more time building with their data.]]></description>
+            <link>https://windsurf.com/blog/devin-for-databricks-migrations</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-for-databricks-migrations</guid>
+            <pubDate>Wed, 18 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Fixing Critical Node & PHP Flaws]]></title>
-            <description><![CDATA[On October 21, 2026 the PHP and Node.js projects released security updates addressing vulnerabilities that can allow remote code execution. We packaged the remediation workflow we used ourselves into Vulnerability Fixes, an open-source plugin for Devin and any coding agent: it identifies affected repositories, asks before changing anything, patches each deployment to a verified fixed version, tests before and after, and opens one focused PR per repo.]]></description>
-            <link>https://windsurf.com/blog/vulnerability-fixes-plugin</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/vulnerability-fixes-plugin</guid>
-            <pubDate>Wed, 21 Oct 2026 22:00:00 GMT</pubDate>
+            <title><![CDATA[Checking for NGINX2Root and Java4Shell with Threats in Devin Security]]></title>
+            <description><![CDATA[Helping customers scan for and patch the recently disclosed NGINX2Root and Java4Shell vulnerabilities with Threats in Devin Security.]]></description>
+            <link>https://windsurf.com/blog/nginx2root-java4shell-threats</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/nginx2root-java4shell-threats</guid>
+            <pubDate>Tue, 17 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A smarter approach to AI cost controls: allocating spend by efficiency]]></title>
-            <description><![CDATA[Blanket usage caps hold back your most efficient engineers. Efficiency Score, Devin Coach, and efficiency-based approvals let enterprises allocate AI spend by engineering efficiency instead.]]></description>
-            <link>https://windsurf.com/blog/efficiency-based-cost-controls</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/efficiency-based-cost-controls</guid>
-            <pubDate>Sun, 18 Oct 2026 22:00:00 GMT</pubDate>
+            <title><![CDATA[Gemini 4 Neon is now available in Devin]]></title>
+            <description><![CDATA[Gemini 4 Neon is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 46.2%, the best result from a Google model, about a point behind Claude Opus 5.5 at about a third of the cost.]]></description>
+            <link>https://windsurf.com/blog/gemini-4-neon</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-neon</guid>
+            <pubDate>Tue, 17 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing Devin Oncall]]></title>
-            <description><![CDATA[Devin Oncall is now generally available. Devin automatically investigates alerts and bug reports and helps your team diagnose and resolve production incidents.]]></description>
-            <link>https://windsurf.com/blog/introducing-devin-oncall</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/introducing-devin-oncall</guid>
-            <pubDate>Wed, 14 Oct 2026 22:00:00 GMT</pubDate>
+            <title><![CDATA[Introducing Devin Bots: from tasks to outcomes]]></title>
+            <description><![CDATA[Introducing Devin Bots: engineering teammates that own your goals and lead teams of Devins to deliver them.]]></description>
+            <link>https://windsurf.com/blog/introducing-devin-bots</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/introducing-devin-bots</guid>
+            <pubDate>Mon, 16 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin in Pylon: Driving faster Median Time To Fix]]></title>
-            <description><![CDATA[Support teams can now start Devin investigations directly from Pylon, and engineers pick them up with the first pass of work already done.]]></description>
-            <link>https://windsurf.com/blog/devin-in-pylon</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-in-pylon</guid>
-            <pubDate>Mon, 12 Oct 2026 22:00:00 GMT</pubDate>
+            <title><![CDATA[Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering]]></title>
+            <description><![CDATA[Cognition and McKinsey & Company are pairing Devin with McKinsey's operating model work so enterprises can tie added engineering capacity to measurable business results.]]></description>
+            <link>https://windsurf.com/blog/cognition-mckinsey-alliance</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/cognition-mckinsey-alliance</guid>
+            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Product]]></title>
@@ -135,12 +135,6 @@
             <link>https://windsurf.com/blog/category/industry</link>
             <guid isPermaLink="false">https://windsurf.com/blog/category/industry</guid>
             <pubDate>Thu, 21 May 2020 14:39:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Case Studies]]></title>
-            <link>https://windsurf.com/blog/category/case-studies</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/category/case-studies</guid>
-            <pubDate>Thu, 18 Jun 2020 01:01:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Show more posts]]></title>

@@ -4,11 +4,18 @@
         <description><![CDATA[All Cursor feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:45:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/cursor.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 09 Nov 2026 23:00:00 GMT</pubDate>
+        <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[An update on our recent security incident]]></title>
+            <link>https://cursor.com/blog/security-incident-update</link>
+            <guid isPermaLink="false">https://cursor.com/blog/security-incident-update</guid>
+            <category><![CDATA[company]]></category>
+            <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Cursor Projects is now multiplayer]]></title>
             <link>https://cursor.com/blog/projects-multiplayer</link>
@@ -101,13 +108,6 @@
             <title><![CDATA[Firetiger joins Cursor]]></title>
             <link>https://cursor.com/blog/firetiger</link>
             <guid isPermaLink="false">https://cursor.com/blog/firetiger</guid>
-            <category><![CDATA[company]]></category>
-            <pubDate>Wed, 12 Aug 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cursor earns AIUC-1 certification for agent security and reliability]]></title>
-            <link>https://cursor.com/blog/aiuc-1</link>
-            <guid isPermaLink="false">https://cursor.com/blog/aiuc-1</guid>
             <category><![CDATA[company]]></category>
             <pubDate>Wed, 12 Aug 2026 22:00:00 GMT</pubDate>
         </item>

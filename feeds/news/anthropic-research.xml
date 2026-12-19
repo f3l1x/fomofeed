@@ -4,11 +4,83 @@
         <description><![CDATA[RSS feed for Anthropic Research]]></description>
         <link>https://www.anthropic.com/research</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:44:15 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:03:27 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/anthropic-research.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2020 10:45:00 GMT</pubDate>
+        <pubDate>Tue, 08 Dec 2020 06:29:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Progress on FlashProve: New features and improved efficiency]]></title>
+            <link>https://www.anthropic.com/research/progress-on-flashprove</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/progress-on-flashprove</guid>
+            <pubDate>Fri, 30 Oct 2020 17:44:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Anthropic Economic Index data release: December 2026]]></title>
+            <link>https://www.anthropic.com/research/economic-index-data-release-december-2026</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/economic-index-data-release-december-2026</guid>
+            <pubDate>Tue, 14 Jul 2020 10:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Understanding the acceleration in AI capabilities]]></title>
+            <link>https://www.anthropic.com/research/acceleration-in-ai-capabilities</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/acceleration-in-ai-capabilities</guid>
+            <pubDate>Mon, 21 Sep 2020 18:38:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The political economy of multi-agent governance]]></title>
+            <link>https://www.anthropic.com/research/multi-agent-governance</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/multi-agent-governance</guid>
+            <pubDate>Fri, 06 Mar 2020 08:04:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Can coding agents accelerate social science?]]></title>
+            <link>https://www.anthropic.com/research/social-science-rct</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/social-science-rct</guid>
+            <pubDate>Sat, 22 Aug 2020 10:48:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Measuring model capabilities for pacing the frontier]]></title>
+            <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</guid>
+            <pubDate>Tue, 21 Apr 2020 03:09:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Looking back on the 2026 midterms]]></title>
+            <link>https://www.anthropic.com/research/2026-midterms</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/2026-midterms</guid>
+            <pubDate>Mon, 09 Mar 2020 17:16:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Wellbeing and AI use: A study of 2,000 Claude users]]></title>
+            <link>https://www.anthropic.com/research/wellbeing-ai-use</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/wellbeing-ai-use</guid>
+            <pubDate>Wed, 12 Feb 2020 17:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Migrating our Messages API to Rust]]></title>
+            <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/migrating-api-to-rust</guid>
+            <pubDate>Tue, 14 Apr 2020 00:32:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Working with AI]]></title>
+            <link>https://www.anthropic.com/research/working-with-ai</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/working-with-ai</guid>
+            <pubDate>Wed, 15 Jan 2020 20:05:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Claude solves two open problems in the physics of black holes]]></title>
+            <link>https://www.anthropic.com/research/claude-black-hole-physics</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/claude-black-hole-physics</guid>
+            <pubDate>Sat, 08 Aug 2020 18:47:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Updating our coordinated vulnerability disclosure policy timelines]]></title>
+            <link>https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines</guid>
+            <pubDate>Thu, 12 Nov 2020 22:58:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Building strong safety evaluations]]></title>
             <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
@@ -34,100 +106,22 @@
             <pubDate>Sun, 26 Jan 2020 18:34:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[AI for scientific discovery: How researchers use Claude]]></title>
+            <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/how-researchers-use-claude</guid>
+            <pubDate>Fri, 28 Feb 2020 18:41:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Investigating vault particles with Claude]]></title>
+            <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
+            <pubDate>Tue, 08 Dec 2020 06:29:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Progress on provable inference for large language models]]></title>
             <link>https://www.anthropic.com/research/provable-inference</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
             <pubDate>Wed, 08 Jan 2020 06:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Early progress on accelerating drug development with Claude]]></title>
-            <link>https://www.anthropic.com/research/early-progress-drug-development</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/early-progress-drug-development</guid>
-            <pubDate>Sat, 26 Sep 2020 10:46:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[An alignment assessment of the UK AISI cybertesting incident]]></title>
-            <link>https://www.anthropic.com/research/alignment-assessment-ukaisi</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/alignment-assessment-ukaisi</guid>
-            <pubDate>Sat, 04 Apr 2020 20:57:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How Claude designed protein binders against scorpion neurotoxins]]></title>
-            <link>https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-scorpion-toxin-binder-design</guid>
-            <pubDate>Sun, 27 Dec 2020 10:45:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Working at the frontier shapes expectations for the future]]></title>
-            <link>https://www.anthropic.com/research/expectations-for-the-future</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/expectations-for-the-future</guid>
-            <pubDate>Mon, 10 Feb 2020 13:57:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[How employment is changing at Anthropic]]></title>
-            <link>https://www.anthropic.com/research/employment-at-anthropic</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/employment-at-anthropic</guid>
-            <pubDate>Wed, 29 Jul 2020 16:21:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The AI expectations gap]]></title>
-            <link>https://www.anthropic.com/research/ai-expectations-gap</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/ai-expectations-gap</guid>
-            <pubDate>Mon, 05 Oct 2020 03:05:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Designing more efficient quantum circuits with Claude]]></title>
-            <link>https://www.anthropic.com/research/designing-efficient-quantum-circuits</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/designing-efficient-quantum-circuits</guid>
-            <pubDate>Mon, 10 Aug 2020 21:35:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Redesigning source control at Anthropic]]></title>
-            <link>https://www.anthropic.com/research/redesigning-source-control</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/redesigning-source-control</guid>
-            <pubDate>Sun, 23 Feb 2020 20:53:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Investigating unintended model actions in our evaluations and internal use]]></title>
-            <link>https://www.anthropic.com/research/investigating-unintended-model-actions</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/investigating-unintended-model-actions</guid>
-            <pubDate>Sun, 28 Jun 2020 19:11:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The missing map of the sky]]></title>
-            <link>https://www.anthropic.com/research/the-missing-map-of-the-sky</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/the-missing-map-of-the-sky</guid>
-            <pubDate>Mon, 07 Dec 2020 03:13:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Claude-shaped science]]></title>
-            <link>https://www.anthropic.com/research/claude-shaped-science</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-shaped-science</guid>
-            <pubDate>Mon, 13 Jul 2020 04:37:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What work can robots do?]]></title>
-            <link>https://www.anthropic.com/research/what-work-can-robots-do</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/what-work-can-robots-do</guid>
-            <pubDate>Sat, 06 Jun 2020 17:03:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What do you want from AI?]]></title>
-            <link>https://www.anthropic.com/research/your-thoughts-on-ai</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/your-thoughts-on-ai</guid>
-            <pubDate>Tue, 15 Sep 2020 11:43:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Project Swap: What happens when agents trade for us?]]></title>
-            <link>https://www.anthropic.com/research/project-swap</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/project-swap</guid>
-            <pubDate>Mon, 27 Jan 2020 23:23:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Claude discovers a novel enzyme system with CRISPR-like repeats]]></title>
-            <link>https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/claude-discovers-novel-enzyme-system</guid>
-            <pubDate>Thu, 21 May 2020 16:55:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

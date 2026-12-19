@@ -4,45 +4,127 @@
         <description><![CDATA[Aggregated blogs feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/blogs/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:45:18 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
+        <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[Introducing Devin Apps]]></title>
-            <description><![CDATA[Devin Apps are live, private web applications hosted directly on Devin's cloud computer. Here is how to create, share, and update one.]]></description>
-            <link>https://windsurf.com/blog/devin-apps</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-apps</guid>
+            <title><![CDATA[Lies, Damned Lies, and AI Benchmarks]]></title>
+            <link>https://hamel.dev/blog/posts/benchmarks/index.html</link>
+            <guid isPermaLink="false">https://hamel.dev/blog/posts/benchmarks/index.html</guid>
+            <pubDate>Thu, 17 Dec 2026 08:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Neon vs Opus: we measured what benchmarks can’t tell you]]></title>
+            <description><![CDATA[Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.]]></description>
+            <link>https://windsurf.com/blog/neon-vs-opus</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/neon-vs-opus</guid>
+            <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Outcomes and Budgets]]></title>
+            <description><![CDATA[Today, we’re introducing Outcomes and Budgets for Devin Bots. You can now give a Bot an Outcome to own like “get our median CI time under five minutes” and a budget to work with.]]></description>
+            <link>https://windsurf.com/blog/outcomes-and-budgets</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/outcomes-and-budgets</guid>
+            <pubDate>Sun, 13 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[GPT-6.3 Astra is now available in Devin]]></title>
+            <description><![CDATA[GPT-6.3 Astra is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 44.1%, level with GPT-6.2 Astra at about three-quarters of the cost.]]></description>
+            <link>https://windsurf.com/blog/gpt-6-3-astra</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/gpt-6-3-astra</guid>
+            <pubDate>Thu, 10 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Systems engineering at a new pace with OpenMBEE, NASA JPL & Devin]]></title>
+            <description><![CDATA[Engineers from the OpenMBEE community built OpenSysML, the first open runtime for SysML v2, in 10 weeks with Devin, which authored 80.8% of the project's 17,228 commits.]]></description>
+            <link>https://windsurf.com/blog/opensysml</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/opensysml</guid>
+            <pubDate>Mon, 07 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing Devin Red Teaming: Attack Yourself First]]></title>
+            <description><![CDATA[Devin Red Teaming is generally available: autonomous agents test your live systems like an attacker would, prove every finding, and open pull requests with the fixes.]]></description>
+            <link>https://windsurf.com/blog/red-teaming</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/red-teaming</guid>
+            <pubDate>Sun, 06 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How Cognition is preparing for the cryptographic future]]></title>
+            <description><![CDATA[What this week's cryptography news means, what Cognition is doing to move to post-quantum cryptography, and what we recommend for enterprises and individuals.]]></description>
+            <link>https://windsurf.com/blog/preparing-for-the-cryptographic-future</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/preparing-for-the-cryptographic-future</guid>
+            <pubDate>Wed, 02 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Devin Gets a GPU]]></title>
+            <description><![CDATA[Today, we’re launching GPU support for Devin’s Cloud VMs. Teams working on graphics, game development, machine learning, or scientific workloads can use NVIDIA T4s directly in Devin Cloud.]]></description>
+            <link>https://windsurf.com/blog/devin-gets-a-gpu</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-gets-a-gpu</guid>
+            <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing Devin in AWS Transform: From modernized code to production on AWS]]></title>
+            <description><![CDATA[Devin is now in AWS Transform. Start a Devin session from the job chat, and review its pull requests, test results and screenshots in the same job.]]></description>
+            <link>https://windsurf.com/blog/devin-in-aws-transform</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-in-aws-transform</guid>
+            <pubDate>Tue, 01 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Devin for Databricks Migrations: Less time migrating, more time building]]></title>
+            <description><![CDATA[We're partnering with Databricks to help enterprises move off legacy data platforms faster, so engineering teams can spend more time building with their data.]]></description>
+            <link>https://windsurf.com/blog/devin-for-databricks-migrations</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/devin-for-databricks-migrations</guid>
+            <pubDate>Wed, 18 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Checking for NGINX2Root and Java4Shell with Threats in Devin Security]]></title>
+            <description><![CDATA[Helping customers scan for and patch the recently disclosed NGINX2Root and Java4Shell vulnerabilities with Threats in Devin Security.]]></description>
+            <link>https://windsurf.com/blog/nginx2root-java4shell-threats</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/nginx2root-java4shell-threats</guid>
+            <pubDate>Tue, 17 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gemini 4 Neon is now available in Devin]]></title>
+            <description><![CDATA[Gemini 4 Neon is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 46.2%, the best result from a Google model, about a point behind Claude Opus 5.5 at about a third of the cost.]]></description>
+            <link>https://windsurf.com/blog/gemini-4-neon</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-neon</guid>
+            <pubDate>Tue, 17 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Introducing Devin Bots: from tasks to outcomes]]></title>
+            <description><![CDATA[Introducing Devin Bots: engineering teammates that own your goals and lead teams of Devins to deliver them.]]></description>
+            <link>https://windsurf.com/blog/introducing-devin-bots</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/introducing-devin-bots</guid>
+            <pubDate>Mon, 16 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Making open models work for long-horizon agentic workloads]]></title>
+            <description><![CDATA[Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.]]></description>
+            <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
+            <guid isPermaLink="false">https://ollama.com/blog/open-models-long-horizon-agents</guid>
+            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering]]></title>
+            <description><![CDATA[Cognition and McKinsey & Company are pairing Devin with McKinsey's operating model work so enterprises can tie added engineering capacity to measurable business results.]]></description>
+            <link>https://windsurf.com/blog/cognition-mckinsey-alliance</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/cognition-mckinsey-alliance</guid>
+            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[End‑to‑End 4‑Bit Training]]></title>
+            <link>https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</link>
+            <guid isPermaLink="false">https://thinkingmachines.ai/blog/end-to-end-4-bit-training/</guid>
             <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin's new Teams plan]]></title>
-            <description><![CDATA[The Devin Teams plan now includes Devin Desktop for every user, free sessions powered by SWE-2, SSO, cost controls, and a standard BAA for Teams customers.]]></description>
-            <link>https://windsurf.com/blog/devin-teams-plan</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-teams-plan</guid>
-            <pubDate>Wed, 11 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gemini 4 Hydrogen is now available in Devin]]></title>
-            <description><![CDATA[Gemini 4 Hydrogen is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 38.2%, within a point of GPT-6.1 Sol, at about 40% less per task than Gemini 4 Carbon.]]></description>
-            <link>https://windsurf.com/blog/gemini-4-hydrogen</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-hydrogen</guid>
-            <pubDate>Tue, 10 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Claude Mythos 5.2 is now available in Devin Security]]></title>
-            <description><![CDATA[Claude Mythos 5.2 is now available in Devin Security for customers with frontier cyber model access through Devin.]]></description>
-            <link>https://windsurf.com/blog/claude-mythos-5-2-security</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/claude-mythos-5-2-security</guid>
-            <pubDate>Tue, 10 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Gemini 4 Carbon is now available in Devin]]></title>
-            <description><![CDATA[Gemini 4 Carbon is now live in Devin Desktop and Devin CLI. On FrontierCode 2.0 it scores 40.0%, up from Gemini 4 Argon's 26.3%, at a lower cost per task.]]></description>
-            <link>https://windsurf.com/blog/gemini-4-carbon</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/gemini-4-carbon</guid>
-            <pubDate>Mon, 09 Nov 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[An update on our recent security incident]]></title>
+            <link>https://cursor.com/blog/security-incident-update</link>
+            <guid isPermaLink="false">https://cursor.com/blog/security-incident-update</guid>
+            <category><![CDATA[company]]></category>
+            <pubDate>Thu, 12 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Cursor Projects is now multiplayer]]></title>
@@ -52,27 +134,6 @@
             <pubDate>Mon, 09 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Claude Fable 5.2 is now available in Devin]]></title>
-            <description><![CDATA[Claude Fable 5.2 is now live in Devin. It takes the top spot on FrontierCode 2.0 with a score of 49.1%, up from Fable 5.1's 32.4%.]]></description>
-            <link>https://windsurf.com/blog/claude-fable-5-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/claude-fable-5-2</guid>
-            <pubDate>Sun, 08 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Devin Review 2.0]]></title>
-            <description><![CDATA[Since August, we’ve cut the cost of reviewing a PR by 82%. Devin Review is now cheap and effective enough to run on every PR.]]></description>
-            <link>https://windsurf.com/blog/devin-review-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-review-2</guid>
-            <pubDate>Wed, 04 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Hierarchical budgets: manage AI spend the way your company is organized]]></title>
-            <description><![CDATA[Hierarchical budgets let enterprise admins allocate ACU budgets to department leaders, who can distribute and approve usage limits for their own sub-teams, projects, and users.]]></description>
-            <link>https://windsurf.com/blog/hierarchical-budgets</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/hierarchical-budgets</guid>
-            <pubDate>Sun, 01 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Security notice — malicious version of Anthropic.claude-code (2.1.312 and 2.1.313) identified in the Cursor VS Code Extension Marketplace]]></title>
             <link>https://cursor.com/blog/claude-code-extension-security-notice</link>
             <guid isPermaLink="false">https://cursor.com/blog/claude-code-extension-security-notice</guid>
@@ -80,25 +141,11 @@
             <pubDate>Wed, 28 Oct 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Devin Security 2.0: Built for the new threat landscape]]></title>
-            <description><![CDATA[Frontier-model scanning, prioritization grounded in your environment, and autonomous remediation that turns security findings into pull requests.]]></description>
-            <link>https://windsurf.com/blog/devin-security-2</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-security-2</guid>
-            <pubDate>Sun, 25 Oct 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Speech models in Ollama]]></title>
             <description><![CDATA[Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.]]></description>
             <link>https://ollama.com/blog/speech-models</link>
             <guid isPermaLink="false">https://ollama.com/blog/speech-models</guid>
             <pubDate>Fri, 23 Oct 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Fixing Critical Node & PHP Flaws]]></title>
-            <description><![CDATA[On October 21, 2026 the PHP and Node.js projects released security updates addressing vulnerabilities that can allow remote code execution. We packaged the remediation workflow we used ourselves into Vulnerability Fixes, an open-source plugin for Devin and any coding agent: it identifies affected repositories, asks before changing anything, patches each deployment to a verified fixed version, tests before and after, and opens one focused PR per repo.]]></description>
-            <link>https://windsurf.com/blog/vulnerability-fixes-plugin</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/vulnerability-fixes-plugin</guid>
-            <pubDate>Wed, 21 Oct 2026 22:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[How To Use Decision Models for Evals]]></title>
@@ -121,13 +168,6 @@
             <pubDate>Sun, 18 Oct 2026 22:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[A smarter approach to AI cost controls: allocating spend by efficiency]]></title>
-            <description><![CDATA[Blanket usage caps hold back your most efficient engineers. Efficiency Score, Devin Coach, and efficiency-based approvals let enterprises allocate AI spend by engineering efficiency instead.]]></description>
-            <link>https://windsurf.com/blog/efficiency-based-cost-controls</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/efficiency-based-cost-controls</guid>
-            <pubDate>Sun, 18 Oct 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Reflection's Beam is freely available on Ollama for a limited time]]></title>
             <description><![CDATA[Reflection's first open-weight model is now available on Ollama, and free for a limited time only. Beam is designed for software engineering, reasoning, and long-running agentic tasks. Access Beam through Ollama's cloud.]]></description>
             <link>https://ollama.com/blog/reflection-beam</link>
@@ -141,24 +181,10 @@
             <pubDate>Thu, 15 Oct 2026 22:00:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Introducing Devin Oncall]]></title>
-            <description><![CDATA[Devin Oncall is now generally available. Devin automatically investigates alerts and bug reports and helps your team diagnose and resolve production incidents.]]></description>
-            <link>https://windsurf.com/blog/introducing-devin-oncall</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/introducing-devin-oncall</guid>
-            <pubDate>Wed, 14 Oct 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Run AI agents safely with Ollama and Fly.io]]></title>
             <description><![CDATA[AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.]]></description>
             <link>https://ollama.com/blog/fly-io-sprites</link>
             <guid isPermaLink="false">https://ollama.com/blog/fly-io-sprites</guid>
-            <pubDate>Mon, 12 Oct 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Devin in Pylon: Driving faster Median Time To Fix]]></title>
-            <description><![CDATA[Support teams can now start Devin investigations directly from Pylon, and engineers pick them up with the first pass of work already done.]]></description>
-            <link>https://windsurf.com/blog/devin-in-pylon</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/devin-in-pylon</guid>
             <pubDate>Mon, 12 Oct 2026 22:00:00 GMT</pubDate>
         </item>
         <item>
@@ -259,13 +285,6 @@
             <title><![CDATA[Firetiger joins Cursor]]></title>
             <link>https://cursor.com/blog/firetiger</link>
             <guid isPermaLink="false">https://cursor.com/blog/firetiger</guid>
-            <category><![CDATA[company]]></category>
-            <pubDate>Wed, 12 Aug 2026 22:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cursor earns AIUC-1 certification for agent security and reliability]]></title>
-            <link>https://cursor.com/blog/aiuc-1</link>
-            <guid isPermaLink="false">https://cursor.com/blog/aiuc-1</guid>
             <category><![CDATA[company]]></category>
             <pubDate>Wed, 12 Aug 2026 22:00:00 GMT</pubDate>
         </item>
@@ -2458,20 +2477,70 @@
             <pubDate>Thu, 21 May 2020 14:39:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Case Studies]]></title>
-            <link>https://windsurf.com/blog/category/case-studies</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/category/case-studies</guid>
-            <pubDate>Thu, 18 Jun 2020 01:01:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Show more posts]]></title>
             <link>https://windsurf.com/blog/page/2</link>
             <guid isPermaLink="false">https://windsurf.com/blog/page/2</guid>
             <pubDate>Sat, 25 Jul 2020 18:24:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[The Smallest Claude Is a Better Software Engineer Than the Biggest GPT]]></title>
-            <description><![CDATA[We benchmarked five frontier coding agents on 60 real software engineering tasks. Every Claude beat every GPT. The biggest difference? Staff-level engineering judgment.]]></description>
+            <title><![CDATA[Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price]]></title>
+            <description><![CDATA[Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.]]></description>
+            <link>https://www.surgehq.ai/blog/gemini-helium</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
+            <pubDate>Thu, 19 Nov 2020 18:33:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reward Hacking Starts in the Environment]]></title>
+            <description><![CDATA[We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.]]></description>
+            <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
+            <pubDate>Thu, 23 Apr 2020 14:45:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Passing the Tests Isn't the Job: Training GLM 5.3 for Engineering Judgment]]></title>
+            <description><![CDATA[RL on 2,209 Surge engineering tasks more than doubled GLM 5.3’s sudo L7 score and added 24.3pp on Terminal-Bench 4 by teaching judgment, not just code.]]></description>
+            <link>https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</guid>
+            <pubDate>Sun, 26 Jan 2020 05:32:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[DAYJOB: Accounting — Can AI Agents Be Trusted With the Books?]]></title>
+            <description><![CDATA[DAYJOB: Accounting tests whether they can do the work of professional accountants: investigating messy evidence, catching issues nobody explicitly flagged, and knowing when not to make a change.]]></description>
+            <link>https://www.surgehq.ai/blog/dayjob-accounting</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-accounting</guid>
+            <pubDate>Fri, 09 Oct 2020 02:06:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Newtonometry: Could AI Have Discovered Gravity Too?]]></title>
+            <description><![CDATA[Newtonometry, Surge AI's new applied science benchmark testing whether AI agents can do the work of real scientists.]]></description>
+            <link>https://www.surgehq.ai/blog/newtonometry</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/newtonometry</guid>
+            <pubDate>Sat, 21 Nov 2020 23:50:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Glimmers of RSI: Coding Agents Are on an Exponential Curve]]></title>
+            <description><![CDATA[Coding agents aren't just improving. They're improving faster and developing the engineering judgment to debug complex systems, verify their own work, and challenge flawed assumptions. Surge AI's latest research explores how these advances in coding signal the beginnings of recursive self-improvement.]]></description>
+            <link>https://www.surgehq.ai/blog/glimmers-of-rsi</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/glimmers-of-rsi</guid>
+            <pubDate>Fri, 22 May 2020 09:42:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Gemini 4 Neon Scores #1 on the Tuesday@Work Index, Overtaking Claude]]></title>
+            <description><![CDATA[Gemini 4 Neon tops our Tuesday@Work Index at 71.6, leading Finance, GDP.xlsx, and Riemann-bench while excelling across professional work.]]></description>
+            <link>https://www.surgehq.ai/blog/gemini-4-neon</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-4-neon</guid>
+            <pubDate>Wed, 16 Dec 2020 19:48:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[DAYJOB: Law — Can AI Agents Think Like Lawyers?]]></title>
+            <description><![CDATA[DAYJOB: Law challenges AI agents to investigate independently, reason through complex legal problems, and exercise professional judgment when evidence is incomplete or contradictory.]]></description>
+            <link>https://www.surgehq.ai/blog/dayjob-law</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/dayjob-law</guid>
+            <pubDate>Thu, 23 Jul 2020 03:37:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[The Smallest Claude is a Better Software Engineer Than the Biggest GPT]]></title>
+            <description><![CDATA[We benchmarked the top Claude and GPT models on sudo L7. Every Claude beat every GPT.]]></description>
             <link>https://www.surgehq.ai/blog/claude-vs-gpt-software-engineering</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/claude-vs-gpt-software-engineering</guid>
             <pubDate>Sun, 24 May 2020 23:09:00 GMT</pubDate>
@@ -2505,7 +2574,7 @@
             <pubDate>Tue, 28 Jul 2020 11:46:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[sudo L7: Can Coding Agents Act Like Staff Engineers?]]></title>
+            <title><![CDATA[sudo L7: Do Coding Agents Have the Taste and Judgment of Staff Engineers?]]></title>
             <description><![CDATA[Introducing sudo L7, a coding benchmark testing whether AI agents can go beyond correct code and exercise staff-level engineering judgment.]]></description>
             <link>https://www.surgehq.ai/blog/sudo-l7</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/sudo-l7</guid>
@@ -2895,6 +2964,20 @@
             <link>https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/why-context-aware-datasets-are-crucial-for-data-centric-ai</guid>
             <pubDate>Tue, 30 Jun 2020 16:28:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Better Judgment, Not Just Better Tool Use: What Nemotron Learned From RL]]></title>
+            <description><![CDATA[Reinforcement learning on Surge data nearly doubled Nemotron’s workflow completion on AutomationBench, improving performance on unseen apps, information gathering, problem-solving, and policy compliance.]]></description>
+            <link>https://www.surgehq.ai/blog/nemotron-automationbench-training</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/nemotron-automationbench-training</guid>
+            <pubDate>Wed, 03 Jun 2020 07:30:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Coding Agent Harnesses Don’t Replace Good Judgment]]></title>
+            <description><![CDATA[Coding agent harnesses and skill packs mostly fail to teach the model new skills. The gains mostly come from getting the agent to think longer – and those gains are less efficient than setting a higher reasoning effort natively.]]></description>
+            <link>https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/coding-agent-harnesses-part-2</guid>
+            <pubDate>Mon, 18 May 2020 05:03:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

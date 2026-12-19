@@ -4,9 +4,17 @@
         <description><![CDATA[RSS feed for Claude Blog]]></description>
         <link>https://claude.com/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 13 Nov 2026 20:43:12 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 21:02:25 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/claude-blog.xml" rel="self" type="application/rss+xml"/>
+        <pubDate>Sat, 17 Oct 2020 18:49:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Best practices]]></title>
+            <description><![CDATA[Proven workflows and practical guides to help your team get more out of Claude, from first steps to advanced use.]]></description>
+            <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
+            <guid isPermaLink="false">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
+            <pubDate>Sat, 17 Oct 2020 18:49:00 GMT</pubDate>
+        </item>
     </channel>
 </rss>
