@@ -4,7 +4,7 @@
         <description><![CDATA[RSS feed for Anthropic News]]></description>
         <link>https://www.anthropic.com/news</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:02:30 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:55:00 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/anthropic-news.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Tue, 08 Dec 2020 10:17:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -21,6 +21,12 @@
             <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
             <pubDate>Tue, 15 Sep 2020 21:39:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Policy]]></title>
+            <link>https://www.anthropic.com/news/policy</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
+            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Features]]></title>
@@ -65,10 +71,10 @@
             <pubDate>Tue, 07 Jan 2020 07:34:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Policy]]></title>
-            <link>https://www.anthropic.com/news/policy</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
-            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
+            <title><![CDATA[Updating the alignment and AI R&D risk assessments from our August Risk Report]]></title>
+            <link>https://www.anthropic.com/news/risk-report-updates</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/risk-report-updates</guid>
+            <pubDate>Tue, 10 Mar 2020 08:41:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
@@ -165,18 +171,6 @@
             <link>https://www.anthropic.com/news/singapore-office-opening</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/singapore-office-opening</guid>
             <pubDate>Sun, 27 Sep 2020 04:06:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Strengthening our defenses against distillation attacks]]></title>
-            <link>https://www.anthropic.com/news/distillation-defenses</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/distillation-defenses</guid>
-            <pubDate>Sun, 29 Mar 2020 03:52:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing the Anthropic Cyber Mission]]></title>
-            <link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/anthropic-cyber-mission</guid>
-            <pubDate>Wed, 04 Nov 2020 02:55:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

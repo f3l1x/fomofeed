@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated news feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/news/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:57:00 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Tue, 08 Dec 2020 10:17:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -15,6 +15,13 @@
             <link>https://claude.dev/blog/rethinking-claude-code-best-practices/</link>
             <guid isPermaLink="false">https://claude.dev/blog/rethinking-claude-code-best-practices/</guid>
             <pubDate>Sat, 17 Oct 2020 18:49:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Using decision models with A2UI]]></title>
+            <description><![CDATA[A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...]]></description>
+            <link>https://developers.googleblog.com/using-decision-models-with-a2ui/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/using-decision-models-with-a2ui/</guid>
+            <pubDate>Wed, 08 Jan 2020 13:43:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs]]></title>
@@ -80,13 +87,6 @@
             <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Tuning evaluation metrics to your agent's domain]]></title>
-            <description><![CDATA[Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]></description>
-            <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
-            <pubDate>Fri, 02 Oct 2020 12:46:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Announcements]]></title>
             <link>https://www.anthropic.com/news/announcements</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/announcements</guid>
@@ -98,6 +98,12 @@
             <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
             <pubDate>Tue, 15 Sep 2020 21:39:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Policy]]></title>
+            <link>https://www.anthropic.com/news/policy</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
+            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Features]]></title>
@@ -142,10 +148,10 @@
             <pubDate>Tue, 07 Jan 2020 07:34:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Policy]]></title>
-            <link>https://www.anthropic.com/news/policy</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/policy</guid>
-            <pubDate>Fri, 14 Aug 2020 03:20:00 GMT</pubDate>
+            <title><![CDATA[Updating the alignment and AI R&D risk assessments from our August Risk Report]]></title>
+            <link>https://www.anthropic.com/news/risk-report-updates</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/risk-report-updates</guid>
+            <pubDate>Tue, 10 Mar 2020 08:41:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Joint statement on transition to post-quantum cryptography]]></title>
@@ -244,16 +250,10 @@
             <pubDate>Sun, 27 Sep 2020 04:06:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Strengthening our defenses against distillation attacks]]></title>
-            <link>https://www.anthropic.com/news/distillation-defenses</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/distillation-defenses</guid>
-            <pubDate>Sun, 29 Mar 2020 03:52:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Introducing the Anthropic Cyber Mission]]></title>
-            <link>https://www.anthropic.com/news/anthropic-cyber-mission</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/anthropic-cyber-mission</guid>
-            <pubDate>Wed, 04 Nov 2020 02:55:00 GMT</pubDate>
+            <title><![CDATA[Sharing our current approach to aligning Claude]]></title>
+            <link>https://www.anthropic.com/research/aligning-claude</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
+            <pubDate>Sun, 09 Feb 2020 08:48:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Progress on FlashProve: New features and improved efficiency]]></title>
@@ -362,12 +362,6 @@
             <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
             <pubDate>Tue, 08 Dec 2020 06:29:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Progress on provable inference for large language models]]></title>
-            <link>https://www.anthropic.com/research/provable-inference</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/provable-inference</guid>
-            <pubDate>Wed, 08 Jan 2020 06:05:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

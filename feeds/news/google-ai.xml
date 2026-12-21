@@ -4,11 +4,18 @@
         <description><![CDATA[RSS feed for Google AI Blog]]></description>
         <link>https://developers.googleblog.com/search/?technology_categories=AI</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:02:28 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:54:58 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/google-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Using decision models with A2UI]]></title>
+            <description><![CDATA[A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...]]></description>
+            <link>https://developers.googleblog.com/using-decision-models-with-a2ui/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/using-decision-models-with-a2ui/</guid>
+            <pubDate>Wed, 08 Jan 2020 13:43:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs]]></title>
             <description><![CDATA[This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.]]></description>
@@ -71,13 +78,6 @@
             <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
             <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
             <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Tuning evaluation metrics to your agent's domain]]></title>
-            <description><![CDATA[Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.]]></description>
-            <link>https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/</guid>
-            <pubDate>Fri, 02 Oct 2020 12:46:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

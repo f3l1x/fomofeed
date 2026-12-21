@@ -4,16 +4,17 @@
         <description><![CDATA[Aggregated blogs feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/blogs/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 11:27:44 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:57:00 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[OpenAI Bounces Back, Qwen4 Goes Local, Gemini's Live Model, RSI In Action]]></title>
-            <link>https://www.deeplearning.ai/the-batch/issue-384</link>
-            <guid isPermaLink="false">https://www.deeplearning.ai/the-batch/issue-384</guid>
-            <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+            <title><![CDATA[Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin]]></title>
+            <description><![CDATA[Claude Opus 5.6 and Claude Sonnet 5.6 are now live in Devin Desktop and Devin CLI, with a preview on Devin Cloud through January 4th, 2027. They take the top two spots on FrontierCode 2.0 at 57.6% and 52.1%, and Sonnet 5.6 beats Fable 5.2 at less than a tenth of the cost.]]></description>
+            <link>https://windsurf.com/blog/claude-opus-5-6-sonnet-5-6</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/claude-opus-5-6-sonnet-5-6</guid>
+            <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Lies, Damned Lies, and AI Benchmarks]]></title>
@@ -110,13 +111,6 @@
             <description><![CDATA[Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.]]></description>
             <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
             <guid isPermaLink="false">https://ollama.com/blog/open-models-long-horizon-agents</guid>
-            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering]]></title>
-            <description><![CDATA[Cognition and McKinsey & Company are pairing Devin with McKinsey's operating model work so enterprises can tie added engineering capacity to measurable business results.]]></description>
-            <link>https://windsurf.com/blog/cognition-mckinsey-alliance</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/cognition-mckinsey-alliance</guid>
             <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>

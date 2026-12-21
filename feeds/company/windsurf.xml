@@ -4,11 +4,18 @@
         <description><![CDATA[All Windsurf feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 21:57:01 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/windsurf.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 16 Dec 2026 23:00:00 GMT</pubDate>
+        <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Claude Opus 5.6 and Claude Sonnet 5.6 are now available in Devin]]></title>
+            <description><![CDATA[Claude Opus 5.6 and Claude Sonnet 5.6 are now live in Devin Desktop and Devin CLI, with a preview on Devin Cloud through January 4th, 2027. They take the top two spots on FrontierCode 2.0 at 57.6% and 52.1%, and Sonnet 5.6 beats Fable 5.2 at less than a tenth of the cost.]]></description>
+            <link>https://windsurf.com/blog/claude-opus-5-6-sonnet-5-6</link>
+            <guid isPermaLink="false">https://windsurf.com/blog/claude-opus-5-6-sonnet-5-6</guid>
+            <pubDate>Sun, 20 Dec 2026 23:00:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Neon vs Opus: we measured what benchmarks can’t tell you]]></title>
             <description><![CDATA[Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.]]></description>
@@ -92,13 +99,6 @@
             <link>https://windsurf.com/blog/introducing-devin-bots</link>
             <guid isPermaLink="false">https://windsurf.com/blog/introducing-devin-bots</guid>
             <pubDate>Mon, 16 Nov 2026 23:00:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Cognition and McKinsey form an alliance to help enterprises prove the value of AI in software engineering]]></title>
-            <description><![CDATA[Cognition and McKinsey & Company are pairing Devin with McKinsey's operating model work so enterprises can tie added engineering capacity to measurable business results.]]></description>
-            <link>https://windsurf.com/blog/cognition-mckinsey-alliance</link>
-            <guid isPermaLink="false">https://windsurf.com/blog/cognition-mckinsey-alliance</guid>
-            <pubDate>Sun, 15 Nov 2026 23:00:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Product]]></title>
