@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated blogs feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/blogs/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 18:07:03 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 11:27:44 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -2487,6 +2487,20 @@
             <link>https://windsurf.com/blog/page/2</link>
             <guid isPermaLink="false">https://windsurf.com/blog/page/2</guid>
             <pubDate>Sat, 25 Jul 2020 18:24:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[We Gave Five AI Agents a $200k Post-Training Budget. One Had to Improve Itself.]]></title>
+            <description><![CDATA[We spent $106,472 testing whether five AI agents could post-train a smaller language model. We even asked one to improve itself. Here’s what happened.]]></description>
+            <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
+            <pubDate>Sat, 28 Nov 2020 19:29:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Amazon’s Ergo Beat Opus 5.5 on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27.]]></title>
+            <description><![CDATA[Amazon’s Ergo beat Claude Opus 5.5 on DeepSWE but finished 26th of 27 on Surge AI’s coding benchmark. What does that tell us?]]></description>
+            <link>https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</guid>
+            <pubDate>Sun, 19 Apr 2020 19:51:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price]]></title>
