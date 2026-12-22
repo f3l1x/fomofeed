@@ -4,11 +4,18 @@
         <description><![CDATA[RSS feed for Google AI Blog]]></description>
         <link>https://developers.googleblog.com/search/?technology_categories=AI</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 21:54:58 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 20:06:45 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news/google-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Fri, 27 Nov 2020 14:11:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU]]></title>
+            <description><![CDATA[This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.]]></description>
+            <link>https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</guid>
+            <pubDate>Sat, 29 Aug 2020 22:57:00 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Using decision models with A2UI]]></title>
             <description><![CDATA[A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...]]></description>
@@ -71,13 +78,6 @@
             <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
             <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
             <pubDate>Mon, 29 Jun 2020 02:36:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog]]></title>
-            <description><![CDATA[Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.]]></description>
-            <link>https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/</guid>
-            <pubDate>Sun, 16 Feb 2020 09:19:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

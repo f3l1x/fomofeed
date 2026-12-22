@@ -4,11 +4,95 @@
         <description><![CDATA[RSS feed for OpenAI Codex Releases]]></description>
         <link>https://github.com/openai/codex/releases</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 11:27:43 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 20:08:07 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/changelogs/openai-codex-releases.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 21 Dec 2026 10:23:41 GMT</pubDate>
+        <pubDate>Tue, 22 Dec 2026 19:18:46 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[0.180.0-alpha.29]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.29]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29</guid>
+            <pubDate>Tue, 22 Dec 2026 19:18:46 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.28]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.28]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28</guid>
+            <pubDate>Tue, 22 Dec 2026 17:36:20 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.27]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.27]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27</guid>
+            <pubDate>Tue, 22 Dec 2026 15:02:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.26]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.26]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26</guid>
+            <pubDate>Tue, 22 Dec 2026 13:27:39 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.25]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.25]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25</guid>
+            <pubDate>Tue, 22 Dec 2026 10:32:34 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.24]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.24]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24</guid>
+            <pubDate>Tue, 22 Dec 2026 08:43:26 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.23]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.23]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23</guid>
+            <pubDate>Tue, 22 Dec 2026 07:21:31 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.22]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.22]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22</guid>
+            <pubDate>Tue, 22 Dec 2026 05:12:58 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.21]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.21]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21</guid>
+            <pubDate>Tue, 22 Dec 2026 03:45:51 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.20]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.20]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20</guid>
+            <pubDate>Tue, 22 Dec 2026 01:27:43 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.19]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.19]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19</guid>
+            <pubDate>Mon, 21 Dec 2026 20:57:22 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.180.0-alpha.18]]></title>
+            <description><![CDATA[Release 0.180.0-alpha.18]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18</guid>
+            <pubDate>Mon, 21 Dec 2026 18:02:07 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[0.180.0-alpha.16]]></title>
             <description><![CDATA[Release 0.180.0-alpha.16]]></description>
@@ -563,13 +647,6 @@
             <pubDate>Fri, 04 Dec 2026 21:32:47 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[0.176.0-alpha.10]]></title>
-            <description><![CDATA[Release 0.176.0-alpha.10]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10</guid>
-            <pubDate>Fri, 04 Dec 2026 19:50:11 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[0.176.0-alpha.9]]></title>
             <description><![CDATA[Release 0.176.0-alpha.9]]></description>
             <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.9</link>
@@ -631,83 +708,6 @@
             <link>https://github.com/openai/codex/releases/tag/rust-v0.174.0</link>
             <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.174.0</guid>
             <pubDate>Fri, 04 Dec 2026 02:05:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.176.0-alpha.1]]></title>
-            <description><![CDATA[Release 0.176.0-alpha.1]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1</guid>
-            <pubDate>Fri, 04 Dec 2026 01:51:46 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.28]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.28]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28</guid>
-            <pubDate>Fri, 04 Dec 2026 00:58:44 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.27]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.27]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27</guid>
-            <pubDate>Thu, 03 Dec 2026 22:46:05 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.26]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.26]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26</guid>
-            <pubDate>Thu, 03 Dec 2026 21:02:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.25]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.25]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25</guid>
-            <pubDate>Thu, 03 Dec 2026 19:14:33 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.24]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.24]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24</guid>
-            <pubDate>Thu, 03 Dec 2026 17:43:56 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.23]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.23]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23</guid>
-            <pubDate>Thu, 03 Dec 2026 15:52:42 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.22]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.22]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22</guid>
-            <pubDate>Thu, 03 Dec 2026 14:10:16 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.21]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.21]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21</guid>
-            <pubDate>Thu, 03 Dec 2026 12:46:17 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.20]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.20]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.20</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.20</guid>
-            <pubDate>Thu, 03 Dec 2026 11:21:06 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.175.0-alpha.19]]></title>
-            <description><![CDATA[Release 0.175.0-alpha.19]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19</guid>
-            <pubDate>Thu, 03 Dec 2026 10:27:27 GMT</pubDate>
         </item>
     </channel>
 </rss>
