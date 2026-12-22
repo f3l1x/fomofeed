@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated news feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/news/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 21:57:00 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 10:58:50 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Tue, 08 Dec 2020 10:17:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -110,6 +110,12 @@
             <link>https://www.anthropic.com/news/features</link>
             <guid isPermaLink="false">https://www.anthropic.com/news/features</guid>
             <pubDate>Sat, 08 Feb 2020 14:59:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Piloting a speed limit on AI self-improvement]]></title>
+            <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+            <guid isPermaLink="false">https://www.anthropic.com/news/piloting-a-speed-limit</guid>
+            <pubDate>Tue, 10 Nov 2020 11:32:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Expanding our safeguards on AI research]]></title>
@@ -244,16 +250,16 @@
             <pubDate>Thu, 27 Feb 2020 02:17:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Anthropic opens Singapore office and signs MOU with the Government of Singapore]]></title>
-            <link>https://www.anthropic.com/news/singapore-office-opening</link>
-            <guid isPermaLink="false">https://www.anthropic.com/news/singapore-office-opening</guid>
-            <pubDate>Sun, 27 Sep 2020 04:06:00 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Sharing our current approach to aligning Claude]]></title>
             <link>https://www.anthropic.com/research/aligning-claude</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/aligning-claude</guid>
             <pubDate>Sun, 09 Feb 2020 08:48:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How AI is changing AI research]]></title>
+            <link>https://www.anthropic.com/research/ai-changing-ai-research</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/ai-changing-ai-research</guid>
+            <pubDate>Wed, 12 Feb 2020 02:33:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Progress on FlashProve: New features and improved efficiency]]></title>
@@ -356,12 +362,6 @@
             <link>https://www.anthropic.com/research/how-researchers-use-claude</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/how-researchers-use-claude</guid>
             <pubDate>Fri, 28 Feb 2020 18:41:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Investigating vault particles with Claude]]></title>
-            <link>https://www.anthropic.com/research/investigating-vault-particles-with-claude</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/investigating-vault-particles-with-claude</guid>
-            <pubDate>Tue, 08 Dec 2020 06:29:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
