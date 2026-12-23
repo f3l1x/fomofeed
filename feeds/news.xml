@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated news feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/news/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 20:08:48 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 11:07:23 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Fri, 25 Dec 2020 23:54:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -22,6 +22,13 @@
             <link>https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</link>
             <guid isPermaLink="false">https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/</guid>
             <pubDate>Sat, 29 Aug 2020 22:57:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP]]></title>
+            <description><![CDATA[Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.]]></description>
+            <link>https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</link>
+            <guid isPermaLink="false">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</guid>
+            <pubDate>Sun, 16 Aug 2020 01:47:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Using decision models with A2UI]]></title>
@@ -78,13 +85,6 @@
             <link>https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</link>
             <guid isPermaLink="false">https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/</guid>
             <pubDate>Mon, 04 May 2020 05:41:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Google AI Studio: Publish more, see your data, track usage]]></title>
-            <description><![CDATA[Google AI Studio is rolling out three upgrades for building apps: publish up to 10 apps at no cost, inspect and edit live data with a built-in Firestore Database Viewer, and monitor real-time traffic with automatic Published App Analytics.]]></description>
-            <link>https://developers.googleblog.com/publish-more-apps-google-ai-studio/</link>
-            <guid isPermaLink="false">https://developers.googleblog.com/publish-more-apps-google-ai-studio/</guid>
-            <pubDate>Mon, 29 Jun 2020 02:36:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Announcements]]></title>
