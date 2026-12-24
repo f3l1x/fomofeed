@@ -4,11 +4,18 @@
         <description><![CDATA[RSS feed for Claude Code Releases]]></description>
         <link>https://github.com/anthropics/claude-code/releases</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 11:06:27 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:07:44 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/changelogs/claude-code-releases.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 03:05:04 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 03:55:01 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[v2.1.358]]></title>
+            <description><![CDATA[## What's changed - Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing]]></description>
+            <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
+            <guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.358</guid>
+            <pubDate>Thu, 24 Dec 2026 03:55:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[v2.1.357]]></title>
             <description><![CDATA[## What's changed - Bug fixes and reliability improvements]]></description>
@@ -701,13 +708,6 @@
             <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.238</link>
             <guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.238</guid>
             <pubDate>Thu, 20 Aug 2026 20:33:51 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v2.1.237]]></title>
-            <description><![CDATA[## What's changed - Fixed prompt caching for sessions using an LLM gateway or custom base URL - Added a built-in "Concise" output style: Claude leads with results and skips preamble and narration, while doing the work just as thoroughly. Select it under Output style in /config.]]></description>
-            <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.237</link>
-            <guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.237</guid>
-            <pubDate>Thu, 20 Aug 2026 00:54:41 GMT</pubDate>
         </item>
     </channel>
 </rss>

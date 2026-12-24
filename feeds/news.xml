@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated news feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/news/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 11:07:23 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:07:57 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/news.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Fri, 25 Dec 2020 23:54:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -250,6 +250,12 @@
             <pubDate>Thu, 27 Feb 2020 02:17:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Tools for building a golden library for all of mathematics]]></title>
+            <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+            <pubDate>Mon, 30 Mar 2020 04:39:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Will Claude discover dark matter? No, but it can help (a lot)]]></title>
             <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
@@ -356,12 +362,6 @@
             <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
             <pubDate>Sun, 01 Mar 2020 15:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The components of agent memory]]></title>
-            <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/components-of-agent-memory</guid>
-            <pubDate>Sun, 26 Jan 2020 18:34:00 GMT</pubDate>
         </item>
     </channel>
 </rss>

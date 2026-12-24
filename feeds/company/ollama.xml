@@ -4,11 +4,18 @@
         <description><![CDATA[All Ollama feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:04:29 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:07:57 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/ollama.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sat, 19 Dec 2026 09:09:59 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 04:43:37 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[v0.40.26]]></title>
+            <description><![CDATA[## What's Changed * mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in https://github.com/ollama/ollama/pull/20734 * openai: buffer streamed Responses API text and reasoning by item by @jmorganca in https://github.com/ollama/ollama/pull/20733 * parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in https://github.com/ollama/ollama/pull/20728 * openai: accept blank tool call arguments by @milennalim in https://github.com/ollama/ollama/pull/20595 * docs: clarify cloud model authentication by @ParthSareen in https://github.com/ollama/ollama/pull/20763 * nemochonk: address review follow-ups by @jaingaurav in https://github.com/ollama/ollama/pull/20663 * integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in https://github.com/ollama/ollama/pull/20726 * mlxrunner: reject CUDA startup without a visible GPU by @jaingaurav in https://github.com/ollama/ollama/pull/20777 * integration: skip missing CUDA device errors on Windows hosts without NVIDIA GPUs by @jaingaurav in https://github.com/ollama/ollama/pull/20778 * Fix macOS installer app launch path by @BeauDevCode in https://github.com/ollama/ollama/pull/16640 * agent: add native agent runtime to Ollama by @ParthSareen in https://github.com/ollama/ollama/pull/20443 * cmd: save and load chats as JSON in ollama run -x by @ParthSareen in https://github.com/ollama/ollama/pull/20819 * integration: use the default temperature for Qwen 3.5 2B chat tests by @jaingaurav in https://github.com/ollama/ollama/pull/20784 * cmd: improve input, rendering, and text selection in ollama run -x by @ParthSareen in https://github.com/ollama/ollama/pull/20860 * cmd: handle split escape sequences and unify permission colors in ollama run -x by @ParthSareen in https://github.com/ollama/ollama/pull/20863 * ci: skip standalone macOS MLX tests for isolated CLI changes by @ParthSareen in https://github.com/ollama/ollama/pull/20861 * parsers: rewrite Muse Glimmer tool calling by @jmorganca in https://github.com/ollama/ollama/pull/20855 ## New Contributors * @BeauDevCode made their first contribution in https://github.com/ollama/ollama/pull/16640 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.25...v0.40.26-rc0]]></description>
+            <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</link>
+            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</guid>
+            <pubDate>Thu, 24 Dec 2026 04:43:37 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[v0.40.25]]></title>
             <description><![CDATA[## What's Changed * mlxrunner: draft the next block behind a lone verification by @jaingaurav in https://github.com/ollama/ollama/pull/20590 * mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in https://github.com/ollama/ollama/pull/20649 * cmd: skip opening a browser for signin on headless Linux by @BruceMacD in https://github.com/ollama/ollama/pull/20662 * mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in https://github.com/ollama/ollama/pull/20661 * llama.cpp: version bump b13494 by @pdevine in https://github.com/ollama/ollama/pull/20676 * Add muse-glimmer-1.5 by @pdevine in https://github.com/ollama/ollama/pull/20680 **Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.24...v0.40.25-rc0]]></description>
@@ -820,13 +827,6 @@
             <link>https://github.com/ollama/ollama/releases/tag/v0.17.3</link>
             <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.17.3</guid>
             <pubDate>Fri, 27 Feb 2026 02:21:12 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[v0.17.2]]></title>
-            <description><![CDATA[## What's Changed * Fixed issue where Ollama's app on Windows would crash when a new update has been downloaded **Full Changelog**: https://github.com/ollama/ollama/compare/v0.17.1...v0.17.2]]></description>
-            <link>https://github.com/ollama/ollama/releases/tag/v0.17.2</link>
-            <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.17.2</guid>
-            <pubDate>Thu, 26 Feb 2026 22:41:34 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[The simplest and fastest way to setup OpenClaw]]></title>

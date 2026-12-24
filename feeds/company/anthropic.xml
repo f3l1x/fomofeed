@@ -4,11 +4,18 @@
         <description><![CDATA[All Anthropic feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 11:07:23 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:07:57 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/anthropic.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Wed, 23 Dec 2026 03:05:04 GMT</pubDate>
+        <pubDate>Thu, 24 Dec 2026 03:55:01 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[v2.1.358]]></title>
+            <description><![CDATA[## What's changed - Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing]]></description>
+            <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.358</link>
+            <guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.358</guid>
+            <pubDate>Thu, 24 Dec 2026 03:55:01 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[v2.1.357]]></title>
             <description><![CDATA[## What's changed - Bug fixes and reliability improvements]]></description>
@@ -703,13 +710,6 @@
             <pubDate>Thu, 20 Aug 2026 20:33:51 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[v2.1.237]]></title>
-            <description><![CDATA[## What's changed - Fixed prompt caching for sessions using an LLM gateway or custom base URL - Added a built-in "Concise" output style: Claude leads with results and skips preamble and narration, while doing the work just as thoroughly. Select it under Output style in /config.]]></description>
-            <link>https://github.com/anthropics/claude-code/releases/tag/v2.1.237</link>
-            <guid isPermaLink="false">https://github.com/anthropics/claude-code/releases/tag/v2.1.237</guid>
-            <pubDate>Thu, 20 Aug 2026 00:54:41 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[Best practices]]></title>
             <description><![CDATA[Proven workflows and practical guides to help your team get more out of Claude, from first steps to advanced use.]]></description>
             <link>https://claude.dev/blog/getting-the-most-out-of-opus-5-6/</link>
@@ -880,6 +880,12 @@
             <pubDate>Thu, 27 Feb 2020 02:17:00 GMT</pubDate>
         </item>
         <item>
+            <title><![CDATA[Tools for building a golden library for all of mathematics]]></title>
+            <link>https://www.anthropic.com/research/tools-for-a-golden-library</link>
+            <guid isPermaLink="false">https://www.anthropic.com/research/tools-for-a-golden-library</guid>
+            <pubDate>Mon, 30 Mar 2020 04:39:00 GMT</pubDate>
+        </item>
+        <item>
             <title><![CDATA[Will Claude discover dark matter? No, but it can help (a lot)]]></title>
             <link>https://www.anthropic.com/research/will-claude-discover-dark-matter</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/will-claude-discover-dark-matter</guid>
@@ -986,12 +992,6 @@
             <link>https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</link>
             <guid isPermaLink="false">https://www.anthropic.com/research/teaching-ai-to-build-scientific-models</guid>
             <pubDate>Sun, 01 Mar 2020 15:28:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[The components of agent memory]]></title>
-            <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-            <guid isPermaLink="false">https://www.anthropic.com/research/components-of-agent-memory</guid>
-            <pubDate>Sun, 26 Jan 2020 18:34:00 GMT</pubDate>
         </item>
     </channel>
 </rss>
