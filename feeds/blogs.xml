@@ -4,7 +4,7 @@
         <description><![CDATA[Aggregated blogs feed from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/blogs/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 10:47:49 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 18:36:32 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Tue, 22 Dec 2026 23:00:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -2489,36 +2489,36 @@
             <pubDate>Sat, 25 Jul 2020 18:24:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[We Gave Five AI Agents a $200k Post-Training Budget. One Had to Improve Itself.]]></title>
-            <description><![CDATA[We spent $106,472 testing whether five AI agents could post-train a smaller language model. We even asked one to improve itself. Here’s what happened.]]></description>
+            <title><![CDATA[How Close Are We to RSI? We Gave Five AI Agents $200K to Find Out.]]></title>
+            <description><![CDATA[How close are we to recursive self-improvement? We gave five AI agents a $200K research budget and asked one to improve itself. Here’s what happened.]]></description>
             <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
             <pubDate>Sat, 28 Nov 2020 19:29:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Amazon’s Ergo Beat Opus 5.5 on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27.]]></title>
+            <title><![CDATA[Amazon’s Ergo Beat Opus on DeepSWE. On Our Coding Benchmark, It Finished 26th of 27.]]></title>
             <description><![CDATA[Amazon’s Ergo beat Claude Opus 5.5 on DeepSWE but finished 26th of 27 on Surge AI’s coding benchmark. What does that tell us?]]></description>
             <link>https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/amazon-ergo-coding-benchmarks</guid>
             <pubDate>Sun, 19 Apr 2020 19:51:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Gemini Helium: Close to Gemini 4 Neon at Hydrogen’s Price]]></title>
+            <title><![CDATA[Gemini Helium Is Almost as Good as Neon. It Costs Half as Much.]]></title>
             <description><![CDATA[Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.]]></description>
             <link>https://www.surgehq.ai/blog/gemini-helium</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
             <pubDate>Thu, 19 Nov 2020 18:33:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Reward Hacking Starts in the Environment]]></title>
+            <title><![CDATA[What Happens When You Train AI on Broken RL Environments?]]></title>
             <description><![CDATA[We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.]]></description>
             <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
             <pubDate>Thu, 23 Apr 2020 14:45:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Passing the Tests Isn't the Job: Training GLM 5.3 for Engineering Judgment]]></title>
-            <description><![CDATA[RL on 2,209 Surge engineering tasks more than doubled GLM 5.3’s sudo L7 score and added 24.3pp on Terminal-Bench 4 by teaching judgment, not just code.]]></description>
+            <title><![CDATA[We Taught GLM 5.3 the Taste and Judgment of a Staff Engineer. Its Coding Scores Soared.]]></title>
+            <description><![CDATA[We trained GLM 5.3 on 2,209 tasks that reward engineering taste and judgment, going beyond whether the code passes unit tests. Its score more than doubled on sudo L7 and jumped 24 points on Terminal-Bench 4.]]></description>
             <link>https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/teaching-engineering-judgment-glm-5-3</guid>
             <pubDate>Sun, 26 Jan 2020 05:32:00 GMT</pubDate>
