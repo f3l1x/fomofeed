@@ -4,14 +4,14 @@
         <description><![CDATA[RSS feed for Surge AI Blog]]></description>
         <link>https://www.surgehq.ai/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 18:34:25 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 27 Dec 2026 10:53:34 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/surge-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Wed, 30 Dec 2020 22:46:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[How Close Are We to RSI? We Gave Five AI Agents $200K to Find Out.]]></title>
-            <description><![CDATA[How close are we to recursive self-improvement? We gave five AI agents a $200K research budget and asked one to improve itself. Here’s what happened.]]></description>
+            <title><![CDATA[We Gave Five AI Agents $200K to Post-Train Inkling]]></title>
+            <description><![CDATA[How good is AI at AI research? We gave five AI agents a $200K post-training budget and asked one to improve itself.]]></description>
             <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
             <pubDate>Sat, 28 Nov 2020 19:29:00 GMT</pubDate>
@@ -24,18 +24,11 @@
             <pubDate>Sun, 19 Apr 2020 19:51:00 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[Gemini Helium Is Almost as Good as Neon. It Costs Half as Much.]]></title>
+            <title><![CDATA[Gemini Helium Is Almost as Good as Neon, at Half the Cost]]></title>
             <description><![CDATA[Google’s Gemini Helium on 13 Surge benchmarks: #3 on our Tuesday@Work Index, #1 on DAYJOB: Healthcare and GDP.xlsx, behind on HANDBOOK.md.]]></description>
             <link>https://www.surgehq.ai/blog/gemini-helium</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
             <pubDate>Thu, 19 Nov 2020 18:33:00 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[What Happens When You Train AI on Broken RL Environments?]]></title>
-            <description><![CDATA[We trained GLM-5.3 and Nemotron-3.5-Super on flawed RL environments to study how low-quality training data affects model behavior. On public coding benchmarks, 98 of 126 runs with moderate or serious problems still received full marks, revealing how flawed environments can reinforce shortcuts, rule-breaking, and misleading reporting.]]></description>
-            <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
-            <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
-            <pubDate>Thu, 23 Apr 2020 14:45:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We Taught GLM 5.3 the Taste and Judgment of a Staff Engineer. Its Coding Scores Soared.]]></title>
