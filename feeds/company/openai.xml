@@ -4,11 +4,18 @@
         <description><![CDATA[All Openai feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 28 Dec 2026 12:45:40 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 23:38:32 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/openai.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Mon, 28 Dec 2026 06:53:21 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 17:39:14 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[0.181.0-alpha.34]]></title>
+            <description><![CDATA[Release 0.181.0-alpha.34]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34</guid>
+            <pubDate>Mon, 28 Dec 2026 17:39:14 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[0.181.0-alpha.33]]></title>
             <description><![CDATA[Release 0.181.0-alpha.33]]></description>
@@ -743,13 +750,6 @@
             <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38</link>
             <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38</guid>
             <pubDate>Tue, 08 Dec 2026 01:13:03 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.176.0-alpha.37]]></title>
-            <description><![CDATA[Release 0.176.0-alpha.37]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37</guid>
-            <pubDate>Mon, 07 Dec 2026 22:36:11 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[OpenAI Agents SDK v1.0.0-alpha.5]]></title>
