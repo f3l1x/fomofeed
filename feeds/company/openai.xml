@@ -4,11 +4,25 @@
         <description><![CDATA[All Openai feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 18:42:16 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 28 Dec 2026 12:45:40 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/openai.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Sun, 27 Dec 2026 18:40:53 GMT</pubDate>
+        <pubDate>Mon, 28 Dec 2026 06:53:21 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[0.181.0-alpha.33]]></title>
+            <description><![CDATA[Release 0.181.0-alpha.33]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33</guid>
+            <pubDate>Mon, 28 Dec 2026 06:53:21 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[0.181.0-alpha.32]]></title>
+            <description><![CDATA[Release 0.181.0-alpha.32]]></description>
+            <link>https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32</link>
+            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32</guid>
+            <pubDate>Sun, 27 Dec 2026 20:21:22 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[0.181.0-alpha.31]]></title>
             <description><![CDATA[Release 0.181.0-alpha.31]]></description>
@@ -738,25 +752,11 @@
             <pubDate>Mon, 07 Dec 2026 22:36:11 GMT</pubDate>
         </item>
         <item>
-            <title><![CDATA[0.176.0-alpha.36]]></title>
-            <description><![CDATA[Release 0.176.0-alpha.36]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36</guid>
-            <pubDate>Mon, 07 Dec 2026 20:20:11 GMT</pubDate>
-        </item>
-        <item>
             <title><![CDATA[OpenAI Agents SDK v1.0.0-alpha.5]]></title>
             <description><![CDATA[# OpenAI Agents SDK v1.0.0-alpha.5 Sandbox commands and command hooks can now read variables such as DOCKER_HOST from the executor. Set inherit_env="all" on Sandbox when you create or restore a session. The default, "core", still limits which variables commands inherit. Use "all" only if commands the model runs may read the executor's tool credentials. The SDK excludes reserved SDK and runtime variables. Stdio MCP servers use separate environment settings. ## Highlights - Pass a Pydantic model as output_type to validate the answer and read the typed value from result.final_output. Use result.output_text for the original text. - Hand off a conversation to a named agent or register native subagent roles. Use usage.turn_with_subagents to include native subagent tokens in the turn total. - Check user input, tool calls, and final answers with guardrails. Use RunHooks to observe model requests, responses, and tool calls. - Steer an active turn by ID or stop after the current tools finish. You can also detach the stream reader and keep the event loop running until the turn ends. - Compact session history on demand and resume a pending local tool approval after a worker restarts. ## Upgrade from alpha.4 Set DOCKER_HOST on the executor before starting codex exec-server. Setting it only on the Python client won't send it to a separate executor. In an async function, use your existing sandbox, agent, and prompt to opt in for one run. Supply the setting again when you restore the session. For v0 applications, see the v1 import mapping. ## Install Use a separate virtual environment for v1. Both v0 and v1 use the package name openai-agents. The wheels support standard 64-bit CPython 3.10 through 3.14 and include the Codex runtime. You don't need Rust. Choose the command for your platform. pip checks the SHA-256 digest. **Linux x86-64 (glibc 2.28 or newer)** **Linux ARM64 (glibc 2.28 or newer)** **macOS 11 or newer on Apple Silicon** **Windows x64** Check the installed runtime offline. This command needs no API key and should print 0.172.0. ## Run a history tutor Set OPENAI_API_KEY to your OpenAI API key and OPENAI_MODEL to a Codex-compatible model available to your project. Save this example as tutor.py. Running the tutor makes a billable Responses API request. Expect an answer that mentions 476 CE. ## Release details Full changelog · Wheel build]]></description>
             <link>https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5</link>
             <guid isPermaLink="false">https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.5</guid>
             <pubDate>Mon, 07 Dec 2026 19:05:24 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[0.176.0-alpha.35]]></title>
-            <description><![CDATA[Release 0.176.0-alpha.35]]></description>
-            <link>https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35</link>
-            <guid isPermaLink="false">https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35</guid>
-            <pubDate>Mon, 07 Dec 2026 14:10:42 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[OpenAI Agents SDK v1.0.0-alpha.4]]></title>
