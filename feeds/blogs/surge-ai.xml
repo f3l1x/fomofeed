@@ -4,14 +4,14 @@
         <description><![CDATA[RSS feed for Surge AI Blog]]></description>
         <link>https://www.surgehq.ai/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 27 Dec 2026 10:53:34 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 11:54:49 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/surge-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Wed, 30 Dec 2020 22:46:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
         <item>
-            <title><![CDATA[We Gave Five AI Agents $200K to Post-Train Inkling]]></title>
-            <description><![CDATA[How good is AI at AI research? We gave five AI agents a $200K post-training budget and asked one to improve itself.]]></description>
+            <title><![CDATA[We Gave Five AI Agents $200k to Post-Train Inkling]]></title>
+            <description><![CDATA[How good is AI at AI research? We gave five AI agents a $200k post-training budget and asked one to improve itself.]]></description>
             <link>https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/we-gave-ai-agents-200k-for-post-training</guid>
             <pubDate>Sat, 28 Nov 2020 19:29:00 GMT</pubDate>
