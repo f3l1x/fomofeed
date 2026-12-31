@@ -4,11 +4,18 @@
         <description><![CDATA[RSS feed for Gemini CLI Releases]]></description>
         <link>https://github.com/google-gemini/gemini-cli/releases</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 21:03:53 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 31 Dec 2026 11:50:46 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/changelogs/gemini-cli-releases.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Fri, 18 Dec 2026 01:11:33 GMT</pubDate>
+        <pubDate>Thu, 31 Dec 2026 00:15:33 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Release v0.76.0-nightly.20261230.g4b0312ccb]]></title>
+            <description><![CDATA[## What's Changed * fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890 * fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851 * fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917 * fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978 * ci(workflows): harden chained E2E workflow context validation, permissions, and fork gating by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30995 * fix(core): prevent out-of-workspace shell file reads without confirmation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31036 * ci: migrate npm publishing workflow to OSS Exit Gate by @zarturod in https://github.com/google-gemini/gemini-cli/pull/31018 * fix(core): prevent headless exit_plan_mode from escalating to YOLO by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31123 * fix(core): handle ANSI-C quoting and parsed substitutions in shell policy checks by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/31126 ## New Contributors * @msuozzo made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30978 * @zarturod made their first contribution in https://github.com/google-gemini/gemini-cli/pull/31018 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261218.gd2cc59adf...v0.76.0-nightly.20261230.g4b0312ccb]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261230.g4b0312ccb</guid>
+            <pubDate>Thu, 31 Dec 2026 00:15:33 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Release v0.76.0-nightly.20261218.gd2cc59adf]]></title>
             <description><![CDATA[## What's Changed * fix(core): fail fast on MCP discovery error and separate discovery timeout by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/30835 * fix(core): enforce tool output byte cap on JSON-escaped UTF-8 length by @ssabat94 in https://github.com/google-gemini/gemini-cli/pull/30893 * fix(core): honor settings.json overrides for Browser Agent by @duvanka-prasad in https://github.com/google-gemini/gemini-cli/pull/30894 * fix(cli): handle registry ports when deriving sandbox container names by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30909 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261217.g34a994f4e...v0.76.0-nightly.20261218.gd2cc59adf]]></description>
@@ -701,13 +708,6 @@
             <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260920.gcfbcaa8df</link>
             <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260920.gcfbcaa8df</guid>
             <pubDate>Sun, 20 Sep 2026 01:25:39 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.62.0-nightly.20260919.gcfbcaa8df]]></title>
-            <description><![CDATA[## What's Changed * chore/release: bump version to 0.62.0-nightly.20260918.g9450ade79 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/29383 * fix(core): synchronize ConPTY process exit lifecycle and harden PTY output finalization by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/29379 * fix(cli): suppress uncaught AbortError logs during request cancellation by @urielefrenvirtusa in https://github.com/google-gemini/gemini-cli/pull/29343 * fix(core,cli): improve terminal buffer memory management and format Windows diagnostic paths by @jesussamuel-byte in https://github.com/google-gemini/gemini-cli/pull/29380 * fix(vscode-ide-companion): preserve terminal focus when closing diff tabs by @amelidev in https://github.com/google-gemini/gemini-cli/pull/29378 * fix(core): update auth error documentation link to valid anchor and add fallback (#26140) by @villahernandez-coder in https://github.com/google-gemini/gemini-cli/pull/29377 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.62.0-nightly.20260918.g9450ade79...v0.62.0-nightly.20260919.gcfbcaa8df]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260919.gcfbcaa8df</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260919.gcfbcaa8df</guid>
-            <pubDate>Sat, 19 Sep 2026 01:25:15 GMT</pubDate>
         </item>
     </channel>
 </rss>
