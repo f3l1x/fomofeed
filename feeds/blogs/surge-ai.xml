@@ -4,7 +4,7 @@
         <description><![CDATA[RSS feed for Surge AI Blog]]></description>
         <link>https://www.surgehq.ai/blog</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 29 Dec 2026 11:54:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 21:06:43 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/blogs/surge-ai.xml" rel="self" type="application/rss+xml"/>
         <pubDate>Wed, 30 Dec 2020 22:46:00 GMT</pubDate>
         <language><![CDATA[en]]></language>
@@ -29,6 +29,13 @@
             <link>https://www.surgehq.ai/blog/gemini-helium</link>
             <guid isPermaLink="false">https://www.surgehq.ai/blog/gemini-helium</guid>
             <pubDate>Thu, 19 Nov 2020 18:33:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Reward Hacking Starts in the Environment]]></title>
+            <description><![CDATA[We trained GLM-5.3 and Nemotron 3.5 Super in flawed RL environments that had not cleared our quality-control pipeline. The models exploited gaps to earn rewards without doing the intended work.]]></description>
+            <link>https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</link>
+            <guid isPermaLink="false">https://www.surgehq.ai/blog/what-flawed-rl-environments-reward</guid>
+            <pubDate>Thu, 23 Apr 2020 14:45:00 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[We Taught GLM 5.3 the Taste and Judgment of a Staff Engineer. Its Coding Scores Soared.]]></title>
