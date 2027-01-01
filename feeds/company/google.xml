@@ -4,11 +4,18 @@
         <description><![CDATA[All Google feeds from FomoFeed]]></description>
         <link>https://fomofeed.f3l1x.app/feeds/company/</link>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 31 Dec 2026 11:51:26 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:03:41 GMT</lastBuildDate>
         <atom:link href="https://fomofeed.f3l1x.app/feeds/company/google.xml" rel="self" type="application/rss+xml"/>
-        <pubDate>Thu, 31 Dec 2026 00:15:33 GMT</pubDate>
+        <pubDate>Fri, 01 Jan 2027 01:59:53 GMT</pubDate>
         <language><![CDATA[en]]></language>
         <ttl>60</ttl>
+        <item>
+            <title><![CDATA[Release v0.76.0-nightly.20270101.g4b0312ccb]]></title>
+            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261230.g4b0312ccb...v0.76.0-nightly.20270101.g4b0312ccb]]></description>
+            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb</link>
+            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20270101.g4b0312ccb</guid>
+            <pubDate>Fri, 01 Jan 2027 01:59:53 GMT</pubDate>
+        </item>
         <item>
             <title><![CDATA[Release v0.76.0-nightly.20261230.g4b0312ccb]]></title>
             <description><![CDATA[## What's Changed * fix(cli): synchronize initial IDE trust before evaluating workspace trust by @tadipavan in https://github.com/google-gemini/gemini-cli/pull/30890 * fix(core): harden local subagent execution and improve failure feedback by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/30851 * fix(sandbox): apply folder trust to project sandbox files and adjust launch defaults by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30917 * fix(build): clear bundle/ before esbuild by @msuozzo in https://github.com/google-gemini/gemini-cli/pull/30978 * ci(workflows): harden chained E2E workflow context validation, permissions, and fork gating by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30995 * fix(core): prevent out-of-workspace shell file reads without confirmation by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31036 * ci: migrate npm publishing workflow to OSS Exit Gate by @zarturod in https://github.com/google-gemini/gemini-cli/pull/31018 * fix(core): prevent headless exit_plan_mode from escalating to YOLO by @diegogodinezr in https://github.com/google-gemini/gemini-cli/pull/31123 * fix(core): handle ANSI-C quoting and parsed substitutions in shell policy checks by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/31126 ## New Contributors * @msuozzo made their first contribution in https://github.com/google-gemini/gemini-cli/pull/30978 * @zarturod made their first contribution in https://github.com/google-gemini/gemini-cli/pull/31018 **Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.76.0-nightly.20261218.gd2cc59adf...v0.76.0-nightly.20261230.g4b0312ccb]]></description>
@@ -701,13 +708,6 @@
             <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260921.gcfbcaa8df</link>
             <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260921.gcfbcaa8df</guid>
             <pubDate>Mon, 21 Sep 2026 01:32:58 GMT</pubDate>
-        </item>
-        <item>
-            <title><![CDATA[Release v0.62.0-nightly.20260920.gcfbcaa8df]]></title>
-            <description><![CDATA[**Full Changelog**: https://github.com/google-gemini/gemini-cli/compare/v0.62.0-nightly.20260919.gcfbcaa8df...v0.62.0-nightly.20260920.gcfbcaa8df]]></description>
-            <link>https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260920.gcfbcaa8df</link>
-            <guid isPermaLink="false">https://github.com/google-gemini/gemini-cli/releases/tag/v0.62.0-nightly.20260920.gcfbcaa8df</guid>
-            <pubDate>Sun, 20 Sep 2026 01:25:39 GMT</pubDate>
         </item>
         <item>
             <title><![CDATA[Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU]]></title>
